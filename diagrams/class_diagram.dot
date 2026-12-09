@@ -1,0 +1,27 @@
+digraph UML {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.55", ranksep="0.75", fontname="Arial", label="Robotic Arm Digital Twin | UML class view", labelloc=t, fontsize=20, fontcolor="#20384B"];
+  node [shape=record, style="filled", fillcolor="#F7FAFC", color="#537082", fontname="Arial", fontsize=10, margin="0.12,0.08"];
+  edge [color="#537082", fontname="Arial", fontsize=9, arrowsize=0.8];
+  Controller [label="{Controller|config: SimulationConfig\larm: Arm\nchargers: ChargingBay\ntests: TestGrid\l|process_device(device)\lassign/reserve resources\l}"];
+  Arm [label="{Arm|position: Location\lstate: ArmState\ncarried: Device?\l|transfer(source, destination)\lmove()\l}"];
+  Device [label="{Device|device_id: str\lstate: DeviceState\nlocation: Location or Arm\l|turnaround_minutes\l}"];
+  ChargingBay [label="{ChargingBay|ports: Station[]\l|reserve(device)\lbusy_minutes\l}"];
+  TestGrid [label="{TestGrid|benches: Station[]\l|reserve(device)\lbusy_minutes\l}"];
+  Station [label="{Station|station_id: str\llocation: Location\lreserved_by: id?\loccupant: Device?\l|reserve()\lplace(device) / pick(device)\lrelease_reservation()\l}"];
+  Location [label="{Location|name: str\lx: int\ny: int\l|Manhattan distance\l}"];
+  EventLogger [label="{EventLogger|records: Event[]\l|log(time, type, ...)\lto_csv(path)\l}"];
+  FactorySimulation [label="{FactorySimulation|env: simpy.Environment\lconfig: SimulationConfig\l|run()\l_result()\l}"];
+  FactorySimulation -> Controller [label="creates"];
+  Controller -> Arm [label="commands"];
+  Controller -> ChargingBay [label="reserves"];
+  Controller -> TestGrid [label="reserves"];
+  ChargingBay -> Station [label="contains ports"];
+  TestGrid -> Station [label="contains benches"];
+  Arm -> Device [label="carries 0..1"];
+  Station -> Device [label="occupies 0..1"];
+  Arm -> Location [label="tracks position"];
+  Station -> Location [label="has coordinate"];
+  Controller -> Device [label="processes"];
+  Controller -> EventLogger [label="records events"];
+  {rank=same; ChargingBay; TestGrid;}
+}

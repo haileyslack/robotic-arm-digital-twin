@@ -1,0 +1,57 @@
+digraph Sequence {
+  graph [rankdir=TB, bgcolor="white", pad="0.28", nodesep="0.75", ranksep="0.34", splines=ortho, fontname="Arial", label="One device: arrival, charging, testing, completion", labelloc=t, fontsize=20, fontcolor="#20384B"];
+  node [fontname="Arial", fontsize=9, color="#537082"];
+  edge [fontname="Arial", fontsize=8, color="#537082", arrowsize=0.65];
+  a [shape=box, style="rounded,filled", fillcolor="#EAF0F2", label="Arrival / Idle rack", group="a"];
+  c [shape=box, style="rounded,filled", fillcolor="#EAF0F2", label="Controller", group="c"];
+  r [shape=box, style="rounded,filled", fillcolor="#EAF0F2", label="Robotic arm", group="r"];
+  ch [shape=box, style="rounded,filled", fillcolor="#E5F2F2", label="Charging port Cx", group="ch"];
+  t [shape=box, style="rounded,filled", fillcolor="#F8F0DD", label="Test bench T(r-c)", group="t"];
+  d [shape=box, style="rounded,filled", fillcolor="#EAF0F2", label="Done rack / Exit", group="d"];
+  {rank=same; a; c; r; ch; t; d;}
+  a -> c -> r -> ch -> t -> d [style=invis, weight=100];
+
+  subgraph rows {
+    node [shape=point, width=.05, height=.05, label="", color="#9BAEB8"];
+    edge [style=dashed, arrowhead=none, color="#BCC9CF", weight=10];
+    a1 [group="a"]; c1 [group="c"]; r1 [group="r"]; ch1 [group="ch"]; t1 [group="t"]; d1 [group="d"];
+    a2 [group="a"]; c2 [group="c"]; r2 [group="r"]; ch2 [group="ch"]; t2 [group="t"]; d2 [group="d"];
+    a3 [group="a"]; c3 [group="c"]; r3 [group="r"]; ch3 [group="ch"]; t3 [group="t"]; d3 [group="d"];
+    a4 [group="a"]; c4 [group="c"]; r4 [group="r"]; ch4 [group="ch"]; t4 [group="t"]; d4 [group="d"];
+    a5 [group="a"]; c5 [group="c"]; r5 [group="r"]; ch5 [group="ch"]; t5 [group="t"]; d5 [group="d"];
+    a6 [group="a"]; c6 [group="c"]; r6 [group="r"]; ch6 [group="ch"]; t6 [group="t"]; d6 [group="d"];
+    a7 [group="a"]; c7 [group="c"]; r7 [group="r"]; ch7 [group="ch"]; t7 [group="t"]; d7 [group="d"];
+    a8 [group="a"]; c8 [group="c"]; r8 [group="r"]; ch8 [group="ch"]; t8 [group="t"]; d8 [group="d"];
+    a9 [group="a"]; c9 [group="c"]; r9 [group="r"]; ch9 [group="ch"]; t9 [group="t"]; d9 [group="d"];
+    a10 [group="a"]; c10 [group="c"]; r10 [group="r"]; ch10 [group="ch"]; t10 [group="t"]; d10 [group="d"];
+    a11 [group="a"]; c11 [group="c"]; r11 [group="r"]; ch11 [group="ch"]; t11 [group="t"]; d11 [group="d"];
+    a -> a1 -> a2 -> a3 -> a4 -> a5 -> a6 -> a7 -> a8 -> a9 -> a10 -> a11;
+    c -> c1 -> c2 -> c3 -> c4 -> c5 -> c6 -> c7 -> c8 -> c9 -> c10 -> c11;
+    r -> r1 -> r2 -> r3 -> r4 -> r5 -> r6 -> r7 -> r8 -> r9 -> r10 -> r11;
+    ch -> ch1 -> ch2 -> ch3 -> ch4 -> ch5 -> ch6 -> ch7 -> ch8 -> ch9 -> ch10 -> ch11;
+    t -> t1 -> t2 -> t3 -> t4 -> t5 -> t6 -> t7 -> t8 -> t9 -> t10 -> t11;
+    d -> d1 -> d2 -> d3 -> d4 -> d5 -> d6 -> d7 -> d8 -> d9 -> d10 -> d11;
+    {rank=same; a1; c1; r1; ch1; t1; d1; a1 -> c1 -> r1 -> ch1 -> t1 -> d1 [style=invis, weight=100];}
+    {rank=same; a2; c2; r2; ch2; t2; d2; a2 -> c2 -> r2 -> ch2 -> t2 -> d2 [style=invis, weight=100];}
+    {rank=same; a3; c3; r3; ch3; t3; d3; a3 -> c3 -> r3 -> ch3 -> t3 -> d3 [style=invis, weight=100];}
+    {rank=same; a4; c4; r4; ch4; t4; d4; a4 -> c4 -> r4 -> ch4 -> t4 -> d4 [style=invis, weight=100];}
+    {rank=same; a5; c5; r5; ch5; t5; d5; a5 -> c5 -> r5 -> ch5 -> t5 -> d5 [style=invis, weight=100];}
+    {rank=same; a6; c6; r6; ch6; t6; d6; a6 -> c6 -> r6 -> ch6 -> t6 -> d6 [style=invis, weight=100];}
+    {rank=same; a7; c7; r7; ch7; t7; d7; a7 -> c7 -> r7 -> ch7 -> t7 -> d7 [style=invis, weight=100];}
+    {rank=same; a8; c8; r8; ch8; t8; d8; a8 -> c8 -> r8 -> ch8 -> t8 -> d8 [style=invis, weight=100];}
+    {rank=same; a9; c9; r9; ch9; t9; d9; a9 -> c9 -> r9 -> ch9 -> t9 -> d9 [style=invis, weight=100];}
+    {rank=same; a10; c10; r10; ch10; t10; d10; a10 -> c10 -> r10 -> ch10 -> t10 -> d10 [style=invis, weight=100];}
+    {rank=same; a11; c11; r11; ch11; t11; d11; a11 -> c11 -> r11 -> ch11 -> t11 -> d11 [style=invis, weight=100];}
+  }
+  a1 -> c1 [label="1. arrival(device)", constraint=false, style=solid, arrowhead=vee];
+  c2 -> ch2 [label="2. reserve charger", constraint=false, style=solid, arrowhead=vee];
+  c3 -> r3 [label="3. transfer command", constraint=false, style=solid, arrowhead=vee];
+  r4 -> ch4 [label="4. move and place", constraint=false, style=solid, arrowhead=vee];
+  ch5 -> c5 [label="5. charge complete", constraint=false, style=solid, arrowhead=vee];
+  c6 -> t6 [label="6. reserve bench", constraint=false, style=solid, arrowhead=vee];
+  c7 -> r7 [label="7. transfer command", constraint=false, style=solid, arrowhead=vee];
+  r8 -> t8 [label="8. place at bench", constraint=false, style=solid, arrowhead=vee];
+  t9 -> c9 [label="9. test complete", constraint=false, style=solid, arrowhead=vee];
+  c10 -> r10 [label="10. completion transfer", constraint=false, style=solid, arrowhead=vee];
+  r11 -> d11 [label="11. place or remove", constraint=false, style=solid, arrowhead=vee];
+}

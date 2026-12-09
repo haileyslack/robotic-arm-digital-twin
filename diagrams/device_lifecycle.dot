@@ -1,0 +1,15 @@
+digraph DeviceLifecycle {
+  graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.65", fontname="Arial", label="Device lifecycle and charge-before-test guard", labelloc=t, fontsize=20, fontcolor="#20384B"];
+  node [shape=box, style="rounded,filled", fillcolor="#F7FAFC", color="#537082", fontname="Arial", fontsize=10, margin="0.17,0.1"];
+  edge [color="#537082", fontname="Arial", fontsize=9, arrowsize=0.8];
+  arrival [label="Arrived"];
+  waitc [label="Waiting for charger"];
+  charge [label="Charging"];
+  charged [label="Fully charged"];
+  waitt [label="Waiting for test"];
+  test [label="Testing"];
+  tested [label="Test complete"];
+  done [label="Completed"];
+  arrival -> waitc -> charge -> charged -> waitt -> test -> tested -> done;
+  waitt -> test [label="guard: charge complete", color="#1F8A8A"];
+}
