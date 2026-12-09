@@ -1,0 +1,13 @@
+{
+  "horizon_minutes": 1440,
+  "charger_count": 24,
+  "test_rows": 4,
+  "test_columns": 5,
+  "mean_interarrival_minutes": 15,
+  "arrival_distribution": "exponential",
+  "mean_charge_minutes": 30,
+  "mean_test_minutes": 20,
+  "base_travel_minutes_per_unit": 0.25,
+  "completion_mode": "done_rack",
+  "random_seed": 345
+}

@@ -1,0 +1,19 @@
+digraph ArmState {
+  graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.42", ranksep="0.7", fontname="Arial", label="Robotic arm state machine", labelloc=t, fontsize=20, fontcolor="#20384B"];
+  node [shape=box, style="rounded,filled", fillcolor="#EDF5F7", color="#1F6B75", fontname="Arial", fontsize=11, margin="0.18,0.12"];
+  edge [color="#537082", fontname="Arial", fontsize=9, arrowsize=0.8];
+  start [shape=circle, label="", width=.18, height=.18, fillcolor="#244A66", color="#244A66"];
+  idle [label="Idle\nposition known"];
+  accept [label="TaskAccepted\nendpoints reserved"];
+  source [label="MovingToSource\nempty-arm travel"];
+  pick [label="Picking\nsecure one device"];
+  dest [label="MovingToDestination\nloaded travel"];
+  place [label="Placing\nrelease device"];
+  start -> idle;
+  idle -> accept [label="command accepted"];
+  accept -> source [label="route planned"];
+  source -> pick [label="at source"];
+  pick -> dest [label="device secured"];
+  dest -> place [label="at destination"];
+  place -> idle [label="placement complete; release arm"];
+}

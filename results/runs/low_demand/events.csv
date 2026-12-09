@@ -1,0 +1,1694 @@
+time_min,device_id,event_type,source,destination,station_id,device_state,arm_state,duration_min,details
+58.9019,D0001,arrival,,Idle Rack,,arrived,,,
+58.9019,D0001,device_state,Idle Rack,,,waiting_for_charger,,,
+58.9019,D0001,resource_reserved,,C1,C1,waiting_for_charger,,,stage=charger
+58.9019,D0001,device_state,Idle Rack,,,to_charger,,,
+58.9019,D0001,arm_state,Idle Rack,,,to_charger,task_accepted,,
+58.9019,D0001,transfer_accepted,Idle Rack,C1,,to_charger,task_accepted,,
+58.9019,D0001,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+58.9019,D0001,arm_movement_start,Idle Rack,Idle Rack,,to_charger,moving_to_source,0.0,manhattan_distance=0;loaded=false
+58.9019,D0001,arm_movement_complete,Idle Rack,Idle Rack,,to_charger,moving_to_source,0.0,manhattan_distance=0;loaded=false
+58.9019,D0001,arm_state,Idle Rack,,,to_charger,picking,,
+58.9019,D0001,device_picked,Idle Rack,Arm,,to_charger,picking,,
+58.9019,D0001,arm_state,Arm,,,to_charger,moving_to_destination,,
+58.9019,D0001,arm_movement_start,Idle Rack,C1,,to_charger,moving_to_destination,0.4985,manhattan_distance=2;loaded=true
+59.1335,D0002,arrival,,Idle Rack,,arrived,,,
+59.1335,D0002,device_state,Idle Rack,,,waiting_for_charger,,,
+59.1335,D0002,resource_reserved,,C2,C2,waiting_for_charger,,,stage=charger
+59.1335,D0002,device_state,Idle Rack,,,to_charger,,,
+59.1335,D0002,resource_wait_start,Idle Rack,C2,,to_charger,,,waiting_for=arm
+59.4003,D0001,arm_movement_complete,Idle Rack,C1,,to_charger,moving_to_destination,0.4985,manhattan_distance=2;loaded=true
+59.4003,D0001,arm_state,Arm,,,to_charger,placing,,
+59.4003,D0001,device_placed,,C1,C1,to_charger,,,
+59.4003,D0001,transfer_complete,Idle Rack,C1,,to_charger,placing,,
+59.4003,D0001,arm_state,C1,,,to_charger,idle,,
+59.4003,D0001,charging_start,C1,,,charging,,,
+59.4003,D0001,charging_duration_sampled,,,C1,charging,,24.6298,
+59.4003,D0002,resource_wait_end,Idle Rack,C2,,to_charger,,0.2669,waited_for=arm
+59.4003,D0002,arm_state,Idle Rack,,,to_charger,task_accepted,,
+59.4003,D0002,transfer_accepted,Idle Rack,C2,,to_charger,task_accepted,,
+59.4003,D0002,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+59.4003,D0002,arm_movement_start,C1,Idle Rack,,to_charger,moving_to_source,0.5194,manhattan_distance=2;loaded=false
+59.9198,D0002,arm_movement_complete,C1,Idle Rack,,to_charger,moving_to_source,0.5194,manhattan_distance=2;loaded=false
+59.9198,D0002,arm_state,Idle Rack,,,to_charger,picking,,
+59.9198,D0002,device_picked,Idle Rack,Arm,,to_charger,picking,,
+59.9198,D0002,arm_state,Arm,,,to_charger,moving_to_destination,,
+59.9198,D0002,arm_movement_start,Idle Rack,C2,,to_charger,moving_to_destination,0.7496,manhattan_distance=3;loaded=true
+60.6694,D0002,arm_movement_complete,Idle Rack,C2,,to_charger,moving_to_destination,0.7496,manhattan_distance=3;loaded=true
+60.6694,D0002,arm_state,Arm,,,to_charger,placing,,
+60.6694,D0002,device_placed,,C2,C2,to_charger,,,
+60.6694,D0002,transfer_complete,Idle Rack,C2,,to_charger,placing,,
+60.6694,D0002,arm_state,C2,,,to_charger,idle,,
+60.6694,D0002,charging_start,C2,,,charging,,,
+60.6694,D0002,charging_duration_sampled,,,C2,charging,,28.0867,
+84.0302,D0001,charging_complete,C1,,,charged,,,
+84.0302,D0001,device_state,C1,,,waiting_for_test,,,
+84.0302,D0001,resource_reserved,,T(1-1),T(1-1),waiting_for_test,,,stage=test
+84.0302,D0001,device_state,C1,,,to_test,,,
+84.0302,D0001,arm_state,C1,,,to_test,task_accepted,,
+84.0302,D0001,transfer_accepted,C1,T(1-1),,to_test,task_accepted,,
+84.0302,D0001,arm_state,C1,,,to_test,moving_to_source,,
+84.0302,D0001,arm_movement_start,C2,C1,,to_test,moving_to_source,0.2559,manhattan_distance=1;loaded=false
+84.2861,D0001,arm_movement_complete,C2,C1,,to_test,moving_to_source,0.2559,manhattan_distance=1;loaded=false
+84.2861,D0001,arm_state,C1,,,to_test,picking,,
+84.2861,D0001,resource_released,,,C1,to_test,,,
+84.2861,D0001,device_picked,C1,Arm,C1,to_test,picking,,
+84.2861,D0001,arm_state,Arm,,,to_test,moving_to_destination,,
+84.2861,D0001,arm_movement_start,C1,T(1-1),,to_test,moving_to_destination,2.0736,manhattan_distance=8;loaded=true
+86.3597,D0001,arm_movement_complete,C1,T(1-1),,to_test,moving_to_destination,2.0736,manhattan_distance=8;loaded=true
+86.3597,D0001,arm_state,Arm,,,to_test,placing,,
+86.3597,D0001,device_placed,,T(1-1),T(1-1),to_test,,,
+86.3597,D0001,transfer_complete,C1,T(1-1),,to_test,placing,,
+86.3597,D0001,arm_state,T(1-1),,,to_test,idle,,
+86.3597,D0001,testing_start,T(1-1),,,testing,,,
+86.3597,D0001,testing_duration_sampled,,,T(1-1),testing,,56.4437,
+88.7561,D0002,charging_complete,C2,,,charged,,,
+88.7561,D0002,device_state,C2,,,waiting_for_test,,,
+88.7561,D0002,resource_reserved,,T(1-2),T(1-2),waiting_for_test,,,stage=test
+88.7561,D0002,device_state,C2,,,to_test,,,
+88.7561,D0002,arm_state,C2,,,to_test,task_accepted,,
+88.7561,D0002,transfer_accepted,C2,T(1-2),,to_test,task_accepted,,
+88.7561,D0002,arm_state,C2,,,to_test,moving_to_source,,
+88.7561,D0002,arm_movement_start,T(1-1),C2,,to_test,moving_to_source,1.7084,manhattan_distance=7;loaded=false
+90.4645,D0002,arm_movement_complete,T(1-1),C2,,to_test,moving_to_source,1.7084,manhattan_distance=7;loaded=false
+90.4645,D0002,arm_state,C2,,,to_test,picking,,
+90.4645,D0002,resource_released,,,C2,to_test,,,
+90.4645,D0002,device_picked,C2,Arm,C2,to_test,picking,,
+90.4645,D0002,arm_state,Arm,,,to_test,moving_to_destination,,
+90.4645,D0002,arm_movement_start,C2,T(1-2),,to_test,moving_to_destination,1.9866,manhattan_distance=8;loaded=true
+92.4512,D0002,arm_movement_complete,C2,T(1-2),,to_test,moving_to_destination,1.9866,manhattan_distance=8;loaded=true
+92.4512,D0002,arm_state,Arm,,,to_test,placing,,
+92.4512,D0002,device_placed,,T(1-2),T(1-2),to_test,,,
+92.4512,D0002,transfer_complete,C2,T(1-2),,to_test,placing,,
+92.4512,D0002,arm_state,T(1-2),,,to_test,idle,,
+92.4512,D0002,testing_start,T(1-2),,,testing,,,
+92.4512,D0002,testing_duration_sampled,,,T(1-2),testing,,2.4924,
+94.9436,D0002,testing_complete,T(1-2),,,tested,,,
+94.9436,D0002,arm_state,T(1-2),,,tested,task_accepted,,
+94.9436,D0002,transfer_accepted,T(1-2),Done Rack,,tested,task_accepted,,
+94.9436,D0002,arm_state,T(1-2),,,tested,moving_to_source,,
+94.9436,D0002,arm_movement_start,T(1-2),T(1-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+94.9436,D0002,arm_movement_complete,T(1-2),T(1-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+94.9436,D0002,arm_state,T(1-2),,,tested,picking,,
+94.9436,D0002,resource_released,,,T(1-2),tested,,,
+94.9436,D0002,device_picked,T(1-2),Arm,T(1-2),tested,picking,,
+94.9436,D0002,arm_state,Arm,,,tested,moving_to_destination,,
+94.9436,D0002,arm_movement_start,T(1-2),Done Rack,,tested,moving_to_destination,1.6649,manhattan_distance=7;loaded=true
+96.6085,D0002,arm_movement_complete,T(1-2),Done Rack,,tested,moving_to_destination,1.6649,manhattan_distance=7;loaded=true
+96.6085,D0002,arm_state,Arm,,,tested,placing,,
+96.6085,D0002,device_placed,,Done Rack,,tested,,,
+96.6085,D0002,transfer_complete,T(1-2),Done Rack,,tested,placing,,
+96.6085,D0002,arm_state,Done Rack,,,tested,idle,,
+96.6085,D0002,device_completed,Done Rack,,,completed,,,
+142.8034,D0001,testing_complete,T(1-1),,,tested,,,
+142.8034,D0001,arm_state,T(1-1),,,tested,task_accepted,,
+142.8034,D0001,transfer_accepted,T(1-1),Done Rack,,tested,task_accepted,,
+142.8034,D0001,arm_state,T(1-1),,,tested,moving_to_source,,
+142.8034,D0001,arm_movement_start,Done Rack,T(1-1),,tested,moving_to_source,2.0598,manhattan_distance=8;loaded=false
+144.8632,D0001,arm_movement_complete,Done Rack,T(1-1),,tested,moving_to_source,2.0598,manhattan_distance=8;loaded=false
+144.8632,D0001,arm_state,T(1-1),,,tested,picking,,
+144.8632,D0001,resource_released,,,T(1-1),tested,,,
+144.8632,D0001,device_picked,T(1-1),Arm,T(1-1),tested,picking,,
+144.8632,D0001,arm_state,Arm,,,tested,moving_to_destination,,
+144.8632,D0001,arm_movement_start,T(1-1),Done Rack,,tested,moving_to_destination,2.0643,manhattan_distance=8;loaded=true
+146.9275,D0001,arm_movement_complete,T(1-1),Done Rack,,tested,moving_to_destination,2.0643,manhattan_distance=8;loaded=true
+146.9275,D0001,arm_state,Arm,,,tested,placing,,
+146.9275,D0001,device_placed,,Done Rack,,tested,,,
+146.9275,D0001,transfer_complete,T(1-1),Done Rack,,tested,placing,,
+146.9275,D0001,arm_state,Done Rack,,,tested,idle,,
+146.9275,D0001,device_completed,Done Rack,,,completed,,,
+367.3697,D0003,arrival,,Idle Rack,,arrived,,,
+367.3697,D0003,device_state,Idle Rack,,,waiting_for_charger,,,
+367.3697,D0003,resource_reserved,,C3,C3,waiting_for_charger,,,stage=charger
+367.3697,D0003,device_state,Idle Rack,,,to_charger,,,
+367.3697,D0003,arm_state,Idle Rack,,,to_charger,task_accepted,,
+367.3697,D0003,transfer_accepted,Idle Rack,C3,,to_charger,task_accepted,,
+367.3697,D0003,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+367.3697,D0003,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.4419,manhattan_distance=14;loaded=false
+370.8115,D0003,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.4419,manhattan_distance=14;loaded=false
+370.8115,D0003,arm_state,Idle Rack,,,to_charger,picking,,
+370.8115,D0003,device_picked,Idle Rack,Arm,,to_charger,picking,,
+370.8115,D0003,arm_state,Arm,,,to_charger,moving_to_destination,,
+370.8115,D0003,arm_movement_start,Idle Rack,C3,,to_charger,moving_to_destination,0.9725,manhattan_distance=4;loaded=true
+371.665,D0004,arrival,,Idle Rack,,arrived,,,
+371.665,D0004,device_state,Idle Rack,,,waiting_for_charger,,,
+371.665,D0004,resource_reserved,,C4,C4,waiting_for_charger,,,stage=charger
+371.665,D0004,device_state,Idle Rack,,,to_charger,,,
+371.665,D0004,resource_wait_start,Idle Rack,C4,,to_charger,,,waiting_for=arm
+371.784,D0003,arm_movement_complete,Idle Rack,C3,,to_charger,moving_to_destination,0.9725,manhattan_distance=4;loaded=true
+371.784,D0003,arm_state,Arm,,,to_charger,placing,,
+371.784,D0003,device_placed,,C3,C3,to_charger,,,
+371.784,D0003,transfer_complete,Idle Rack,C3,,to_charger,placing,,
+371.784,D0003,arm_state,C3,,,to_charger,idle,,
+371.784,D0003,charging_start,C3,,,charging,,,
+371.784,D0003,charging_duration_sampled,,,C3,charging,,51.9452,
+371.784,D0004,resource_wait_end,Idle Rack,C4,,to_charger,,0.1189,waited_for=arm
+371.784,D0004,arm_state,Idle Rack,,,to_charger,task_accepted,,
+371.784,D0004,transfer_accepted,Idle Rack,C4,,to_charger,task_accepted,,
+371.784,D0004,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+371.784,D0004,arm_movement_start,C3,Idle Rack,,to_charger,moving_to_source,0.9635,manhattan_distance=4;loaded=false
+372.7474,D0004,arm_movement_complete,C3,Idle Rack,,to_charger,moving_to_source,0.9635,manhattan_distance=4;loaded=false
+372.7474,D0004,arm_state,Idle Rack,,,to_charger,picking,,
+372.7474,D0004,device_picked,Idle Rack,Arm,,to_charger,picking,,
+372.7474,D0004,arm_state,Arm,,,to_charger,moving_to_destination,,
+372.7474,D0004,arm_movement_start,Idle Rack,C4,,to_charger,moving_to_destination,1.2521,manhattan_distance=5;loaded=true
+373.9995,D0004,arm_movement_complete,Idle Rack,C4,,to_charger,moving_to_destination,1.2521,manhattan_distance=5;loaded=true
+373.9995,D0004,arm_state,Arm,,,to_charger,placing,,
+373.9995,D0004,device_placed,,C4,C4,to_charger,,,
+373.9995,D0004,transfer_complete,Idle Rack,C4,,to_charger,placing,,
+373.9995,D0004,arm_state,C4,,,to_charger,idle,,
+373.9995,D0004,charging_start,C4,,,charging,,,
+373.9995,D0004,charging_duration_sampled,,,C4,charging,,22.6698,
+390.0038,D0005,arrival,,Idle Rack,,arrived,,,
+390.0038,D0005,device_state,Idle Rack,,,waiting_for_charger,,,
+390.0038,D0005,resource_reserved,,C5,C5,waiting_for_charger,,,stage=charger
+390.0038,D0005,device_state,Idle Rack,,,to_charger,,,
+390.0038,D0005,arm_state,Idle Rack,,,to_charger,task_accepted,,
+390.0038,D0005,transfer_accepted,Idle Rack,C5,,to_charger,task_accepted,,
+390.0038,D0005,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+390.0038,D0005,arm_movement_start,C4,Idle Rack,,to_charger,moving_to_source,1.2705,manhattan_distance=5;loaded=false
+391.2743,D0005,arm_movement_complete,C4,Idle Rack,,to_charger,moving_to_source,1.2705,manhattan_distance=5;loaded=false
+391.2743,D0005,arm_state,Idle Rack,,,to_charger,picking,,
+391.2743,D0005,device_picked,Idle Rack,Arm,,to_charger,picking,,
+391.2743,D0005,arm_state,Arm,,,to_charger,moving_to_destination,,
+391.2743,D0005,arm_movement_start,Idle Rack,C5,,to_charger,moving_to_destination,1.5229,manhattan_distance=6;loaded=true
+392.7972,D0005,arm_movement_complete,Idle Rack,C5,,to_charger,moving_to_destination,1.5229,manhattan_distance=6;loaded=true
+392.7972,D0005,arm_state,Arm,,,to_charger,placing,,
+392.7972,D0005,device_placed,,C5,C5,to_charger,,,
+392.7972,D0005,transfer_complete,Idle Rack,C5,,to_charger,placing,,
+392.7972,D0005,arm_state,C5,,,to_charger,idle,,
+392.7972,D0005,charging_start,C5,,,charging,,,
+392.7972,D0005,charging_duration_sampled,,,C5,charging,,90.7808,
+396.6693,D0004,charging_complete,C4,,,charged,,,
+396.6693,D0004,device_state,C4,,,waiting_for_test,,,
+396.6693,D0004,resource_reserved,,T(1-3),T(1-3),waiting_for_test,,,stage=test
+396.6693,D0004,device_state,C4,,,to_test,,,
+396.6693,D0004,arm_state,C4,,,to_test,task_accepted,,
+396.6693,D0004,transfer_accepted,C4,T(1-3),,to_test,task_accepted,,
+396.6693,D0004,arm_state,C4,,,to_test,moving_to_source,,
+396.6693,D0004,arm_movement_start,C5,C4,,to_test,moving_to_source,0.2539,manhattan_distance=1;loaded=false
+396.9232,D0004,arm_movement_complete,C5,C4,,to_test,moving_to_source,0.2539,manhattan_distance=1;loaded=false
+396.9232,D0004,arm_state,C4,,,to_test,picking,,
+396.9232,D0004,resource_released,,,C4,to_test,,,
+396.9232,D0004,device_picked,C4,Arm,C4,to_test,picking,,
+396.9232,D0004,arm_state,Arm,,,to_test,moving_to_destination,,
+396.9232,D0004,arm_movement_start,C4,T(1-3),,to_test,moving_to_destination,1.7377,manhattan_distance=7;loaded=true
+398.6609,D0004,arm_movement_complete,C4,T(1-3),,to_test,moving_to_destination,1.7377,manhattan_distance=7;loaded=true
+398.6609,D0004,arm_state,Arm,,,to_test,placing,,
+398.6609,D0004,device_placed,,T(1-3),T(1-3),to_test,,,
+398.6609,D0004,transfer_complete,C4,T(1-3),,to_test,placing,,
+398.6609,D0004,arm_state,T(1-3),,,to_test,idle,,
+398.6609,D0004,testing_start,T(1-3),,,testing,,,
+398.6609,D0004,testing_duration_sampled,,,T(1-3),testing,,11.9384,
+410.5993,D0004,testing_complete,T(1-3),,,tested,,,
+410.5993,D0004,arm_state,T(1-3),,,tested,task_accepted,,
+410.5993,D0004,transfer_accepted,T(1-3),Done Rack,,tested,task_accepted,,
+410.5993,D0004,arm_state,T(1-3),,,tested,moving_to_source,,
+410.5993,D0004,arm_movement_start,T(1-3),T(1-3),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+410.5993,D0004,arm_movement_complete,T(1-3),T(1-3),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+410.5993,D0004,arm_state,T(1-3),,,tested,picking,,
+410.5993,D0004,resource_released,,,T(1-3),tested,,,
+410.5993,D0004,device_picked,T(1-3),Arm,T(1-3),tested,picking,,
+410.5993,D0004,arm_state,Arm,,,tested,moving_to_destination,,
+410.5993,D0004,arm_movement_start,T(1-3),Done Rack,,tested,moving_to_destination,1.4855,manhattan_distance=6;loaded=true
+412.0848,D0004,arm_movement_complete,T(1-3),Done Rack,,tested,moving_to_destination,1.4855,manhattan_distance=6;loaded=true
+412.0848,D0004,arm_state,Arm,,,tested,placing,,
+412.0848,D0004,device_placed,,Done Rack,,tested,,,
+412.0848,D0004,transfer_complete,T(1-3),Done Rack,,tested,placing,,
+412.0848,D0004,arm_state,Done Rack,,,tested,idle,,
+412.0848,D0004,device_completed,Done Rack,,,completed,,,
+423.7291,D0003,charging_complete,C3,,,charged,,,
+423.7291,D0003,device_state,C3,,,waiting_for_test,,,
+423.7291,D0003,resource_reserved,,T(1-4),T(1-4),waiting_for_test,,,stage=test
+423.7291,D0003,device_state,C3,,,to_test,,,
+423.7291,D0003,arm_state,C3,,,to_test,task_accepted,,
+423.7291,D0003,transfer_accepted,C3,T(1-4),,to_test,task_accepted,,
+423.7291,D0003,arm_state,C3,,,to_test,moving_to_source,,
+423.7291,D0003,arm_movement_start,Done Rack,C3,,to_test,moving_to_source,3.5834,manhattan_distance=14;loaded=false
+427.3125,D0003,arm_movement_complete,Done Rack,C3,,to_test,moving_to_source,3.5834,manhattan_distance=14;loaded=false
+427.3125,D0003,arm_state,C3,,,to_test,picking,,
+427.3125,D0003,resource_released,,,C3,to_test,,,
+427.3125,D0003,device_picked,C3,Arm,C3,to_test,picking,,
+427.3125,D0003,arm_state,Arm,,,to_test,moving_to_destination,,
+427.3125,D0003,arm_movement_start,C3,T(1-4),,to_test,moving_to_destination,2.2721,manhattan_distance=9;loaded=true
+429.5847,D0003,arm_movement_complete,C3,T(1-4),,to_test,moving_to_destination,2.2721,manhattan_distance=9;loaded=true
+429.5847,D0003,arm_state,Arm,,,to_test,placing,,
+429.5847,D0003,device_placed,,T(1-4),T(1-4),to_test,,,
+429.5847,D0003,transfer_complete,C3,T(1-4),,to_test,placing,,
+429.5847,D0003,arm_state,T(1-4),,,to_test,idle,,
+429.5847,D0003,testing_start,T(1-4),,,testing,,,
+429.5847,D0003,testing_duration_sampled,,,T(1-4),testing,,3.338,
+432.9227,D0003,testing_complete,T(1-4),,,tested,,,
+432.9227,D0003,arm_state,T(1-4),,,tested,task_accepted,,
+432.9227,D0003,transfer_accepted,T(1-4),Done Rack,,tested,task_accepted,,
+432.9227,D0003,arm_state,T(1-4),,,tested,moving_to_source,,
+432.9227,D0003,arm_movement_start,T(1-4),T(1-4),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+432.9227,D0003,arm_movement_complete,T(1-4),T(1-4),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+432.9227,D0003,arm_state,T(1-4),,,tested,picking,,
+432.9227,D0003,resource_released,,,T(1-4),tested,,,
+432.9227,D0003,device_picked,T(1-4),Arm,T(1-4),tested,picking,,
+432.9227,D0003,arm_state,Arm,,,tested,moving_to_destination,,
+432.9227,D0003,arm_movement_start,T(1-4),Done Rack,,tested,moving_to_destination,1.2473,manhattan_distance=5;loaded=true
+434.1699,D0003,arm_movement_complete,T(1-4),Done Rack,,tested,moving_to_destination,1.2473,manhattan_distance=5;loaded=true
+434.1699,D0003,arm_state,Arm,,,tested,placing,,
+434.1699,D0003,device_placed,,Done Rack,,tested,,,
+434.1699,D0003,transfer_complete,T(1-4),Done Rack,,tested,placing,,
+434.1699,D0003,arm_state,Done Rack,,,tested,idle,,
+434.1699,D0003,device_completed,Done Rack,,,completed,,,
+483.578,D0005,charging_complete,C5,,,charged,,,
+483.578,D0005,device_state,C5,,,waiting_for_test,,,
+483.578,D0005,resource_reserved,,T(1-5),T(1-5),waiting_for_test,,,stage=test
+483.578,D0005,device_state,C5,,,to_test,,,
+483.578,D0005,arm_state,C5,,,to_test,task_accepted,,
+483.578,D0005,transfer_accepted,C5,T(1-5),,to_test,task_accepted,,
+483.578,D0005,arm_state,C5,,,to_test,moving_to_source,,
+483.578,D0005,arm_movement_start,Done Rack,C5,,to_test,moving_to_source,3.1351,manhattan_distance=12;loaded=false
+486.713,D0005,arm_movement_complete,Done Rack,C5,,to_test,moving_to_source,3.1351,manhattan_distance=12;loaded=false
+486.713,D0005,arm_state,C5,,,to_test,picking,,
+486.713,D0005,resource_released,,,C5,to_test,,,
+486.713,D0005,device_picked,C5,Arm,C5,to_test,picking,,
+486.713,D0005,arm_state,Arm,,,to_test,moving_to_destination,,
+486.713,D0005,arm_movement_start,C5,T(1-5),,to_test,moving_to_destination,2.0134,manhattan_distance=8;loaded=true
+488.7264,D0005,arm_movement_complete,C5,T(1-5),,to_test,moving_to_destination,2.0134,manhattan_distance=8;loaded=true
+488.7264,D0005,arm_state,Arm,,,to_test,placing,,
+488.7264,D0005,device_placed,,T(1-5),T(1-5),to_test,,,
+488.7264,D0005,transfer_complete,C5,T(1-5),,to_test,placing,,
+488.7264,D0005,arm_state,T(1-5),,,to_test,idle,,
+488.7264,D0005,testing_start,T(1-5),,,testing,,,
+488.7264,D0005,testing_duration_sampled,,,T(1-5),testing,,2.2399,
+490.9663,D0005,testing_complete,T(1-5),,,tested,,,
+490.9663,D0005,arm_state,T(1-5),,,tested,task_accepted,,
+490.9663,D0005,transfer_accepted,T(1-5),Done Rack,,tested,task_accepted,,
+490.9663,D0005,arm_state,T(1-5),,,tested,moving_to_source,,
+490.9663,D0005,arm_movement_start,T(1-5),T(1-5),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+490.9663,D0005,arm_movement_complete,T(1-5),T(1-5),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+490.9663,D0005,arm_state,T(1-5),,,tested,picking,,
+490.9663,D0005,resource_released,,,T(1-5),tested,,,
+490.9663,D0005,device_picked,T(1-5),Arm,T(1-5),tested,picking,,
+490.9663,D0005,arm_state,Arm,,,tested,moving_to_destination,,
+490.9663,D0005,arm_movement_start,T(1-5),Done Rack,,tested,moving_to_destination,0.9741,manhattan_distance=4;loaded=true
+491.9404,D0005,arm_movement_complete,T(1-5),Done Rack,,tested,moving_to_destination,0.9741,manhattan_distance=4;loaded=true
+491.9404,D0005,arm_state,Arm,,,tested,placing,,
+491.9404,D0005,device_placed,,Done Rack,,tested,,,
+491.9404,D0005,transfer_complete,T(1-5),Done Rack,,tested,placing,,
+491.9404,D0005,arm_state,Done Rack,,,tested,idle,,
+491.9404,D0005,device_completed,Done Rack,,,completed,,,
+514.9571,D0006,arrival,,Idle Rack,,arrived,,,
+514.9571,D0006,device_state,Idle Rack,,,waiting_for_charger,,,
+514.9571,D0006,resource_reserved,,C6,C6,waiting_for_charger,,,stage=charger
+514.9571,D0006,device_state,Idle Rack,,,to_charger,,,
+514.9571,D0006,arm_state,Idle Rack,,,to_charger,task_accepted,,
+514.9571,D0006,transfer_accepted,Idle Rack,C6,,to_charger,task_accepted,,
+514.9571,D0006,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+514.9571,D0006,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.3534,manhattan_distance=14;loaded=false
+518.3104,D0006,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.3534,manhattan_distance=14;loaded=false
+518.3104,D0006,arm_state,Idle Rack,,,to_charger,picking,,
+518.3104,D0006,device_picked,Idle Rack,Arm,,to_charger,picking,,
+518.3104,D0006,arm_state,Arm,,,to_charger,moving_to_destination,,
+518.3104,D0006,arm_movement_start,Idle Rack,C6,,to_charger,moving_to_destination,1.7798,manhattan_distance=7;loaded=true
+520.0902,D0006,arm_movement_complete,Idle Rack,C6,,to_charger,moving_to_destination,1.7798,manhattan_distance=7;loaded=true
+520.0902,D0006,arm_state,Arm,,,to_charger,placing,,
+520.0902,D0006,device_placed,,C6,C6,to_charger,,,
+520.0902,D0006,transfer_complete,Idle Rack,C6,,to_charger,placing,,
+520.0902,D0006,arm_state,C6,,,to_charger,idle,,
+520.0902,D0006,charging_start,C6,,,charging,,,
+520.0902,D0006,charging_duration_sampled,,,C6,charging,,84.1129,
+521.4356,D0007,arrival,,Idle Rack,,arrived,,,
+521.4356,D0007,device_state,Idle Rack,,,waiting_for_charger,,,
+521.4356,D0007,resource_reserved,,C7,C7,waiting_for_charger,,,stage=charger
+521.4356,D0007,device_state,Idle Rack,,,to_charger,,,
+521.4356,D0007,arm_state,Idle Rack,,,to_charger,task_accepted,,
+521.4356,D0007,transfer_accepted,Idle Rack,C7,,to_charger,task_accepted,,
+521.4356,D0007,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+521.4356,D0007,arm_movement_start,C6,Idle Rack,,to_charger,moving_to_source,1.816,manhattan_distance=7;loaded=false
+523.2516,D0007,arm_movement_complete,C6,Idle Rack,,to_charger,moving_to_source,1.816,manhattan_distance=7;loaded=false
+523.2516,D0007,arm_state,Idle Rack,,,to_charger,picking,,
+523.2516,D0007,device_picked,Idle Rack,Arm,,to_charger,picking,,
+523.2516,D0007,arm_state,Arm,,,to_charger,moving_to_destination,,
+523.2516,D0007,arm_movement_start,Idle Rack,C7,,to_charger,moving_to_destination,0.7167,manhattan_distance=3;loaded=true
+523.9683,D0007,arm_movement_complete,Idle Rack,C7,,to_charger,moving_to_destination,0.7167,manhattan_distance=3;loaded=true
+523.9683,D0007,arm_state,Arm,,,to_charger,placing,,
+523.9683,D0007,device_placed,,C7,C7,to_charger,,,
+523.9683,D0007,transfer_complete,Idle Rack,C7,,to_charger,placing,,
+523.9683,D0007,arm_state,C7,,,to_charger,idle,,
+523.9683,D0007,charging_start,C7,,,charging,,,
+523.9683,D0007,charging_duration_sampled,,,C7,charging,,16.6125,
+534.651,D0008,arrival,,Idle Rack,,arrived,,,
+534.651,D0008,device_state,Idle Rack,,,waiting_for_charger,,,
+534.651,D0008,resource_reserved,,C8,C8,waiting_for_charger,,,stage=charger
+534.651,D0008,device_state,Idle Rack,,,to_charger,,,
+534.651,D0008,arm_state,Idle Rack,,,to_charger,task_accepted,,
+534.651,D0008,transfer_accepted,Idle Rack,C8,,to_charger,task_accepted,,
+534.651,D0008,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+534.651,D0008,arm_movement_start,C7,Idle Rack,,to_charger,moving_to_source,0.7855,manhattan_distance=3;loaded=false
+535.4364,D0008,arm_movement_complete,C7,Idle Rack,,to_charger,moving_to_source,0.7855,manhattan_distance=3;loaded=false
+535.4364,D0008,arm_state,Idle Rack,,,to_charger,picking,,
+535.4364,D0008,device_picked,Idle Rack,Arm,,to_charger,picking,,
+535.4364,D0008,arm_state,Arm,,,to_charger,moving_to_destination,,
+535.4364,D0008,arm_movement_start,Idle Rack,C8,,to_charger,moving_to_destination,1.0238,manhattan_distance=4;loaded=true
+536.4602,D0008,arm_movement_complete,Idle Rack,C8,,to_charger,moving_to_destination,1.0238,manhattan_distance=4;loaded=true
+536.4602,D0008,arm_state,Arm,,,to_charger,placing,,
+536.4602,D0008,device_placed,,C8,C8,to_charger,,,
+536.4602,D0008,transfer_complete,Idle Rack,C8,,to_charger,placing,,
+536.4602,D0008,arm_state,C8,,,to_charger,idle,,
+536.4602,D0008,charging_start,C8,,,charging,,,
+536.4602,D0008,charging_duration_sampled,,,C8,charging,,3.0472,
+539.5075,D0008,charging_complete,C8,,,charged,,,
+539.5075,D0008,device_state,C8,,,waiting_for_test,,,
+539.5075,D0008,resource_reserved,,T(2-1),T(2-1),waiting_for_test,,,stage=test
+539.5075,D0008,device_state,C8,,,to_test,,,
+539.5075,D0008,arm_state,C8,,,to_test,task_accepted,,
+539.5075,D0008,transfer_accepted,C8,T(2-1),,to_test,task_accepted,,
+539.5075,D0008,arm_state,C8,,,to_test,moving_to_source,,
+539.5075,D0008,arm_movement_start,C8,C8,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+539.5075,D0008,arm_movement_complete,C8,C8,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+539.5075,D0008,arm_state,C8,,,to_test,picking,,
+539.5075,D0008,resource_released,,,C8,to_test,,,
+539.5075,D0008,device_picked,C8,Arm,C8,to_test,picking,,
+539.5075,D0008,arm_state,Arm,,,to_test,moving_to_destination,,
+539.5075,D0008,arm_movement_start,C8,T(2-1),,to_test,moving_to_destination,1.7615,manhattan_distance=7;loaded=true
+540.5808,D0007,charging_complete,C7,,,charged,,,
+540.5808,D0007,device_state,C7,,,waiting_for_test,,,
+540.5808,D0007,resource_reserved,,T(2-2),T(2-2),waiting_for_test,,,stage=test
+540.5808,D0007,device_state,C7,,,to_test,,,
+540.5808,D0007,resource_wait_start,C7,T(2-2),,to_test,,,waiting_for=arm
+541.269,D0008,arm_movement_complete,C8,T(2-1),,to_test,moving_to_destination,1.7615,manhattan_distance=7;loaded=true
+541.269,D0008,arm_state,Arm,,,to_test,placing,,
+541.269,D0008,device_placed,,T(2-1),T(2-1),to_test,,,
+541.269,D0008,transfer_complete,C8,T(2-1),,to_test,placing,,
+541.269,D0008,arm_state,T(2-1),,,to_test,idle,,
+541.269,D0008,testing_start,T(2-1),,,testing,,,
+541.269,D0008,testing_duration_sampled,,,T(2-1),testing,,8.1771,
+541.269,D0007,resource_wait_end,C7,T(2-2),,to_test,,0.6882,waited_for=arm
+541.269,D0007,arm_state,C7,,,to_test,task_accepted,,
+541.269,D0007,transfer_accepted,C7,T(2-2),,to_test,task_accepted,,
+541.269,D0007,arm_state,C7,,,to_test,moving_to_source,,
+541.269,D0007,arm_movement_start,T(2-1),C7,,to_test,moving_to_source,1.9078,manhattan_distance=8;loaded=false
+543.1767,D0007,arm_movement_complete,T(2-1),C7,,to_test,moving_to_source,1.9078,manhattan_distance=8;loaded=false
+543.1767,D0007,arm_state,C7,,,to_test,picking,,
+543.1767,D0007,resource_released,,,C7,to_test,,,
+543.1767,D0007,device_picked,C7,Arm,C7,to_test,picking,,
+543.1767,D0007,arm_state,Arm,,,to_test,moving_to_destination,,
+543.1767,D0007,arm_movement_start,C7,T(2-2),,to_test,moving_to_destination,2.1771,manhattan_distance=9;loaded=true
+545.3538,D0007,arm_movement_complete,C7,T(2-2),,to_test,moving_to_destination,2.1771,manhattan_distance=9;loaded=true
+545.3538,D0007,arm_state,Arm,,,to_test,placing,,
+545.3538,D0007,device_placed,,T(2-2),T(2-2),to_test,,,
+545.3538,D0007,transfer_complete,C7,T(2-2),,to_test,placing,,
+545.3538,D0007,arm_state,T(2-2),,,to_test,idle,,
+545.3538,D0007,testing_start,T(2-2),,,testing,,,
+545.3538,D0007,testing_duration_sampled,,,T(2-2),testing,,0.942,
+546.2958,D0007,testing_complete,T(2-2),,,tested,,,
+546.2958,D0007,arm_state,T(2-2),,,tested,task_accepted,,
+546.2958,D0007,transfer_accepted,T(2-2),Done Rack,,tested,task_accepted,,
+546.2958,D0007,arm_state,T(2-2),,,tested,moving_to_source,,
+546.2958,D0007,arm_movement_start,T(2-2),T(2-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+546.2958,D0007,arm_movement_complete,T(2-2),T(2-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+546.2958,D0007,arm_state,T(2-2),,,tested,picking,,
+546.2958,D0007,resource_released,,,T(2-2),tested,,,
+546.2958,D0007,device_picked,T(2-2),Arm,T(2-2),tested,picking,,
+546.2958,D0007,arm_state,Arm,,,tested,moving_to_destination,,
+546.2958,D0007,arm_movement_start,T(2-2),Done Rack,,tested,moving_to_destination,1.9849,manhattan_distance=8;loaded=true
+548.2807,D0007,arm_movement_complete,T(2-2),Done Rack,,tested,moving_to_destination,1.9849,manhattan_distance=8;loaded=true
+548.2807,D0007,arm_state,Arm,,,tested,placing,,
+548.2807,D0007,device_placed,,Done Rack,,tested,,,
+548.2807,D0007,transfer_complete,T(2-2),Done Rack,,tested,placing,,
+548.2807,D0007,arm_state,Done Rack,,,tested,idle,,
+548.2807,D0007,device_completed,Done Rack,,,completed,,,
+549.446,D0008,testing_complete,T(2-1),,,tested,,,
+549.446,D0008,arm_state,T(2-1),,,tested,task_accepted,,
+549.446,D0008,transfer_accepted,T(2-1),Done Rack,,tested,task_accepted,,
+549.446,D0008,arm_state,T(2-1),,,tested,moving_to_source,,
+549.446,D0008,arm_movement_start,Done Rack,T(2-1),,tested,moving_to_source,2.2542,manhattan_distance=9;loaded=false
+551.7003,D0008,arm_movement_complete,Done Rack,T(2-1),,tested,moving_to_source,2.2542,manhattan_distance=9;loaded=false
+551.7003,D0008,arm_state,T(2-1),,,tested,picking,,
+551.7003,D0008,resource_released,,,T(2-1),tested,,,
+551.7003,D0008,device_picked,T(2-1),Arm,T(2-1),tested,picking,,
+551.7003,D0008,arm_state,Arm,,,tested,moving_to_destination,,
+551.7003,D0008,arm_movement_start,T(2-1),Done Rack,,tested,moving_to_destination,2.2805,manhattan_distance=9;loaded=true
+553.9808,D0008,arm_movement_complete,T(2-1),Done Rack,,tested,moving_to_destination,2.2805,manhattan_distance=9;loaded=true
+553.9808,D0008,arm_state,Arm,,,tested,placing,,
+553.9808,D0008,device_placed,,Done Rack,,tested,,,
+553.9808,D0008,transfer_complete,T(2-1),Done Rack,,tested,placing,,
+553.9808,D0008,arm_state,Done Rack,,,tested,idle,,
+553.9808,D0008,device_completed,Done Rack,,,completed,,,
+579.1952,D0009,arrival,,Idle Rack,,arrived,,,
+579.1952,D0009,device_state,Idle Rack,,,waiting_for_charger,,,
+579.1952,D0009,resource_reserved,,C9,C9,waiting_for_charger,,,stage=charger
+579.1952,D0009,device_state,Idle Rack,,,to_charger,,,
+579.1952,D0009,arm_state,Idle Rack,,,to_charger,task_accepted,,
+579.1952,D0009,transfer_accepted,Idle Rack,C9,,to_charger,task_accepted,,
+579.1952,D0009,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+579.1952,D0009,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6052,manhattan_distance=14;loaded=false
+582.8004,D0009,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6052,manhattan_distance=14;loaded=false
+582.8004,D0009,arm_state,Idle Rack,,,to_charger,picking,,
+582.8004,D0009,device_picked,Idle Rack,Arm,,to_charger,picking,,
+582.8004,D0009,arm_state,Arm,,,to_charger,moving_to_destination,,
+582.8004,D0009,arm_movement_start,Idle Rack,C9,,to_charger,moving_to_destination,1.1913,manhattan_distance=5;loaded=true
+583.9918,D0009,arm_movement_complete,Idle Rack,C9,,to_charger,moving_to_destination,1.1913,manhattan_distance=5;loaded=true
+583.9918,D0009,arm_state,Arm,,,to_charger,placing,,
+583.9918,D0009,device_placed,,C9,C9,to_charger,,,
+583.9918,D0009,transfer_complete,Idle Rack,C9,,to_charger,placing,,
+583.9918,D0009,arm_state,C9,,,to_charger,idle,,
+583.9918,D0009,charging_start,C9,,,charging,,,
+583.9918,D0009,charging_duration_sampled,,,C9,charging,,13.2314,
+593.1217,D0010,arrival,,Idle Rack,,arrived,,,
+593.1217,D0010,device_state,Idle Rack,,,waiting_for_charger,,,
+593.1217,D0010,resource_reserved,,C10,C10,waiting_for_charger,,,stage=charger
+593.1217,D0010,device_state,Idle Rack,,,to_charger,,,
+593.1217,D0010,arm_state,Idle Rack,,,to_charger,task_accepted,,
+593.1217,D0010,transfer_accepted,Idle Rack,C10,,to_charger,task_accepted,,
+593.1217,D0010,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+593.1217,D0010,arm_movement_start,C9,Idle Rack,,to_charger,moving_to_source,1.2806,manhattan_distance=5;loaded=false
+594.4024,D0010,arm_movement_complete,C9,Idle Rack,,to_charger,moving_to_source,1.2806,manhattan_distance=5;loaded=false
+594.4024,D0010,arm_state,Idle Rack,,,to_charger,picking,,
+594.4024,D0010,device_picked,Idle Rack,Arm,,to_charger,picking,,
+594.4024,D0010,arm_state,Arm,,,to_charger,moving_to_destination,,
+594.4024,D0010,arm_movement_start,Idle Rack,C10,,to_charger,moving_to_destination,1.4702,manhattan_distance=6;loaded=true
+595.8726,D0010,arm_movement_complete,Idle Rack,C10,,to_charger,moving_to_destination,1.4702,manhattan_distance=6;loaded=true
+595.8726,D0010,arm_state,Arm,,,to_charger,placing,,
+595.8726,D0010,device_placed,,C10,C10,to_charger,,,
+595.8726,D0010,transfer_complete,Idle Rack,C10,,to_charger,placing,,
+595.8726,D0010,arm_state,C10,,,to_charger,idle,,
+595.8726,D0010,charging_start,C10,,,charging,,,
+595.8726,D0010,charging_duration_sampled,,,C10,charging,,15.0568,
+597.2231,D0009,charging_complete,C9,,,charged,,,
+597.2231,D0009,device_state,C9,,,waiting_for_test,,,
+597.2231,D0009,resource_reserved,,T(2-3),T(2-3),waiting_for_test,,,stage=test
+597.2231,D0009,device_state,C9,,,to_test,,,
+597.2231,D0009,arm_state,C9,,,to_test,task_accepted,,
+597.2231,D0009,transfer_accepted,C9,T(2-3),,to_test,task_accepted,,
+597.2231,D0009,arm_state,C9,,,to_test,moving_to_source,,
+597.2231,D0009,arm_movement_start,C10,C9,,to_test,moving_to_source,0.2394,manhattan_distance=1;loaded=false
+597.4625,D0009,arm_movement_complete,C10,C9,,to_test,moving_to_source,0.2394,manhattan_distance=1;loaded=false
+597.4625,D0009,arm_state,C9,,,to_test,picking,,
+597.4625,D0009,resource_released,,,C9,to_test,,,
+597.4625,D0009,device_picked,C9,Arm,C9,to_test,picking,,
+597.4625,D0009,arm_state,Arm,,,to_test,moving_to_destination,,
+597.4625,D0009,arm_movement_start,C9,T(2-3),,to_test,moving_to_destination,2.0695,manhattan_distance=8;loaded=true
+599.532,D0009,arm_movement_complete,C9,T(2-3),,to_test,moving_to_destination,2.0695,manhattan_distance=8;loaded=true
+599.532,D0009,arm_state,Arm,,,to_test,placing,,
+599.532,D0009,device_placed,,T(2-3),T(2-3),to_test,,,
+599.532,D0009,transfer_complete,C9,T(2-3),,to_test,placing,,
+599.532,D0009,arm_state,T(2-3),,,to_test,idle,,
+599.532,D0009,testing_start,T(2-3),,,testing,,,
+599.532,D0009,testing_duration_sampled,,,T(2-3),testing,,33.8622,
+604.2032,D0006,charging_complete,C6,,,charged,,,
+604.2032,D0006,device_state,C6,,,waiting_for_test,,,
+604.2032,D0006,resource_reserved,,T(2-4),T(2-4),waiting_for_test,,,stage=test
+604.2032,D0006,device_state,C6,,,to_test,,,
+604.2032,D0006,arm_state,C6,,,to_test,task_accepted,,
+604.2032,D0006,transfer_accepted,C6,T(2-4),,to_test,task_accepted,,
+604.2032,D0006,arm_state,C6,,,to_test,moving_to_source,,
+604.2032,D0006,arm_movement_start,T(2-3),C6,,to_test,moving_to_source,1.4927,manhattan_distance=6;loaded=false
+605.6959,D0006,arm_movement_complete,T(2-3),C6,,to_test,moving_to_source,1.4927,manhattan_distance=6;loaded=false
+605.6959,D0006,arm_state,C6,,,to_test,picking,,
+605.6959,D0006,resource_released,,,C6,to_test,,,
+605.6959,D0006,device_picked,C6,Arm,C6,to_test,picking,,
+605.6959,D0006,arm_state,Arm,,,to_test,moving_to_destination,,
+605.6959,D0006,arm_movement_start,C6,T(2-4),,to_test,moving_to_destination,1.7497,manhattan_distance=7;loaded=true
+607.4456,D0006,arm_movement_complete,C6,T(2-4),,to_test,moving_to_destination,1.7497,manhattan_distance=7;loaded=true
+607.4456,D0006,arm_state,Arm,,,to_test,placing,,
+607.4456,D0006,device_placed,,T(2-4),T(2-4),to_test,,,
+607.4456,D0006,transfer_complete,C6,T(2-4),,to_test,placing,,
+607.4456,D0006,arm_state,T(2-4),,,to_test,idle,,
+607.4456,D0006,testing_start,T(2-4),,,testing,,,
+607.4456,D0006,testing_duration_sampled,,,T(2-4),testing,,17.9718,
+610.9294,D0010,charging_complete,C10,,,charged,,,
+610.9294,D0010,device_state,C10,,,waiting_for_test,,,
+610.9294,D0010,resource_reserved,,T(2-5),T(2-5),waiting_for_test,,,stage=test
+610.9294,D0010,device_state,C10,,,to_test,,,
+610.9294,D0010,arm_state,C10,,,to_test,task_accepted,,
+610.9294,D0010,transfer_accepted,C10,T(2-5),,to_test,task_accepted,,
+610.9294,D0010,arm_state,C10,,,to_test,moving_to_source,,
+610.9294,D0010,arm_movement_start,T(2-4),C10,,to_test,moving_to_source,2.0903,manhattan_distance=8;loaded=false
+613.0197,D0010,arm_movement_complete,T(2-4),C10,,to_test,moving_to_source,2.0903,manhattan_distance=8;loaded=false
+613.0197,D0010,arm_state,C10,,,to_test,picking,,
+613.0197,D0010,resource_released,,,C10,to_test,,,
+613.0197,D0010,device_picked,C10,Arm,C10,to_test,picking,,
+613.0197,D0010,arm_state,Arm,,,to_test,moving_to_destination,,
+613.0197,D0010,arm_movement_start,C10,T(2-5),,to_test,moving_to_destination,2.2065,manhattan_distance=9;loaded=true
+615.2262,D0010,arm_movement_complete,C10,T(2-5),,to_test,moving_to_destination,2.2065,manhattan_distance=9;loaded=true
+615.2262,D0010,arm_state,Arm,,,to_test,placing,,
+615.2262,D0010,device_placed,,T(2-5),T(2-5),to_test,,,
+615.2262,D0010,transfer_complete,C10,T(2-5),,to_test,placing,,
+615.2262,D0010,arm_state,T(2-5),,,to_test,idle,,
+615.2262,D0010,testing_start,T(2-5),,,testing,,,
+615.2262,D0010,testing_duration_sampled,,,T(2-5),testing,,14.0752,
+625.4174,D0006,testing_complete,T(2-4),,,tested,,,
+625.4174,D0006,arm_state,T(2-4),,,tested,task_accepted,,
+625.4174,D0006,transfer_accepted,T(2-4),Done Rack,,tested,task_accepted,,
+625.4174,D0006,arm_state,T(2-4),,,tested,moving_to_source,,
+625.4174,D0006,arm_movement_start,T(2-5),T(2-4),,tested,moving_to_source,0.2582,manhattan_distance=1;loaded=false
+625.6755,D0006,arm_movement_complete,T(2-5),T(2-4),,tested,moving_to_source,0.2582,manhattan_distance=1;loaded=false
+625.6755,D0006,arm_state,T(2-4),,,tested,picking,,
+625.6755,D0006,resource_released,,,T(2-4),tested,,,
+625.6755,D0006,device_picked,T(2-4),Arm,T(2-4),tested,picking,,
+625.6755,D0006,arm_state,Arm,,,tested,moving_to_destination,,
+625.6755,D0006,arm_movement_start,T(2-4),Done Rack,,tested,moving_to_destination,1.4743,manhattan_distance=6;loaded=true
+627.1499,D0006,arm_movement_complete,T(2-4),Done Rack,,tested,moving_to_destination,1.4743,manhattan_distance=6;loaded=true
+627.1499,D0006,arm_state,Arm,,,tested,placing,,
+627.1499,D0006,device_placed,,Done Rack,,tested,,,
+627.1499,D0006,transfer_complete,T(2-4),Done Rack,,tested,placing,,
+627.1499,D0006,arm_state,Done Rack,,,tested,idle,,
+627.1499,D0006,device_completed,Done Rack,,,completed,,,
+629.3014,D0010,testing_complete,T(2-5),,,tested,,,
+629.3014,D0010,arm_state,T(2-5),,,tested,task_accepted,,
+629.3014,D0010,transfer_accepted,T(2-5),Done Rack,,tested,task_accepted,,
+629.3014,D0010,arm_state,T(2-5),,,tested,moving_to_source,,
+629.3014,D0010,arm_movement_start,Done Rack,T(2-5),,tested,moving_to_source,1.2329,manhattan_distance=5;loaded=false
+630.5343,D0010,arm_movement_complete,Done Rack,T(2-5),,tested,moving_to_source,1.2329,manhattan_distance=5;loaded=false
+630.5343,D0010,arm_state,T(2-5),,,tested,picking,,
+630.5343,D0010,resource_released,,,T(2-5),tested,,,
+630.5343,D0010,device_picked,T(2-5),Arm,T(2-5),tested,picking,,
+630.5343,D0010,arm_state,Arm,,,tested,moving_to_destination,,
+630.5343,D0010,arm_movement_start,T(2-5),Done Rack,,tested,moving_to_destination,1.2588,manhattan_distance=5;loaded=true
+631.7931,D0010,arm_movement_complete,T(2-5),Done Rack,,tested,moving_to_destination,1.2588,manhattan_distance=5;loaded=true
+631.7931,D0010,arm_state,Arm,,,tested,placing,,
+631.7931,D0010,device_placed,,Done Rack,,tested,,,
+631.7931,D0010,transfer_complete,T(2-5),Done Rack,,tested,placing,,
+631.7931,D0010,arm_state,Done Rack,,,tested,idle,,
+631.7931,D0010,device_completed,Done Rack,,,completed,,,
+633.3942,D0009,testing_complete,T(2-3),,,tested,,,
+633.3942,D0009,arm_state,T(2-3),,,tested,task_accepted,,
+633.3942,D0009,transfer_accepted,T(2-3),Done Rack,,tested,task_accepted,,
+633.3942,D0009,arm_state,T(2-3),,,tested,moving_to_source,,
+633.3942,D0009,arm_movement_start,Done Rack,T(2-3),,tested,moving_to_source,1.8101,manhattan_distance=7;loaded=false
+635.2043,D0009,arm_movement_complete,Done Rack,T(2-3),,tested,moving_to_source,1.8101,manhattan_distance=7;loaded=false
+635.2043,D0009,arm_state,T(2-3),,,tested,picking,,
+635.2043,D0009,resource_released,,,T(2-3),tested,,,
+635.2043,D0009,device_picked,T(2-3),Arm,T(2-3),tested,picking,,
+635.2043,D0009,arm_state,Arm,,,tested,moving_to_destination,,
+635.2043,D0009,arm_movement_start,T(2-3),Done Rack,,tested,moving_to_destination,1.8249,manhattan_distance=7;loaded=true
+637.0292,D0009,arm_movement_complete,T(2-3),Done Rack,,tested,moving_to_destination,1.8249,manhattan_distance=7;loaded=true
+637.0292,D0009,arm_state,Arm,,,tested,placing,,
+637.0292,D0009,device_placed,,Done Rack,,tested,,,
+637.0292,D0009,transfer_complete,T(2-3),Done Rack,,tested,placing,,
+637.0292,D0009,arm_state,Done Rack,,,tested,idle,,
+637.0292,D0009,device_completed,Done Rack,,,completed,,,
+637.6585,D0011,arrival,,Idle Rack,,arrived,,,
+637.6585,D0011,device_state,Idle Rack,,,waiting_for_charger,,,
+637.6585,D0011,resource_reserved,,C11,C11,waiting_for_charger,,,stage=charger
+637.6585,D0011,device_state,Idle Rack,,,to_charger,,,
+637.6585,D0011,arm_state,Idle Rack,,,to_charger,task_accepted,,
+637.6585,D0011,transfer_accepted,Idle Rack,C11,,to_charger,task_accepted,,
+637.6585,D0011,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+637.6585,D0011,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6748,manhattan_distance=14;loaded=false
+641.3333,D0011,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6748,manhattan_distance=14;loaded=false
+641.3333,D0011,arm_state,Idle Rack,,,to_charger,picking,,
+641.3333,D0011,device_picked,Idle Rack,Arm,,to_charger,picking,,
+641.3333,D0011,arm_state,Arm,,,to_charger,moving_to_destination,,
+641.3333,D0011,arm_movement_start,Idle Rack,C11,,to_charger,moving_to_destination,1.7421,manhattan_distance=7;loaded=true
+643.0754,D0011,arm_movement_complete,Idle Rack,C11,,to_charger,moving_to_destination,1.7421,manhattan_distance=7;loaded=true
+643.0754,D0011,arm_state,Arm,,,to_charger,placing,,
+643.0754,D0011,device_placed,,C11,C11,to_charger,,,
+643.0754,D0011,transfer_complete,Idle Rack,C11,,to_charger,placing,,
+643.0754,D0011,arm_state,C11,,,to_charger,idle,,
+643.0754,D0011,charging_start,C11,,,charging,,,
+643.0754,D0011,charging_duration_sampled,,,C11,charging,,9.871,
+643.8726,D0012,arrival,,Idle Rack,,arrived,,,
+643.8726,D0012,device_state,Idle Rack,,,waiting_for_charger,,,
+643.8726,D0012,resource_reserved,,C12,C12,waiting_for_charger,,,stage=charger
+643.8726,D0012,device_state,Idle Rack,,,to_charger,,,
+643.8726,D0012,arm_state,Idle Rack,,,to_charger,task_accepted,,
+643.8726,D0012,transfer_accepted,Idle Rack,C12,,to_charger,task_accepted,,
+643.8726,D0012,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+643.8726,D0012,arm_movement_start,C11,Idle Rack,,to_charger,moving_to_source,1.8103,manhattan_distance=7;loaded=false
+645.6829,D0012,arm_movement_complete,C11,Idle Rack,,to_charger,moving_to_source,1.8103,manhattan_distance=7;loaded=false
+645.6829,D0012,arm_state,Idle Rack,,,to_charger,picking,,
+645.6829,D0012,device_picked,Idle Rack,Arm,,to_charger,picking,,
+645.6829,D0012,arm_state,Arm,,,to_charger,moving_to_destination,,
+645.6829,D0012,arm_movement_start,Idle Rack,C12,,to_charger,moving_to_destination,2.0111,manhattan_distance=8;loaded=true
+647.6941,D0012,arm_movement_complete,Idle Rack,C12,,to_charger,moving_to_destination,2.0111,manhattan_distance=8;loaded=true
+647.6941,D0012,arm_state,Arm,,,to_charger,placing,,
+647.6941,D0012,device_placed,,C12,C12,to_charger,,,
+647.6941,D0012,transfer_complete,Idle Rack,C12,,to_charger,placing,,
+647.6941,D0012,arm_state,C12,,,to_charger,idle,,
+647.6941,D0012,charging_start,C12,,,charging,,,
+647.6941,D0012,charging_duration_sampled,,,C12,charging,,17.4071,
+652.9464,D0011,charging_complete,C11,,,charged,,,
+652.9464,D0011,device_state,C11,,,waiting_for_test,,,
+652.9464,D0011,resource_reserved,,T(3-1),T(3-1),waiting_for_test,,,stage=test
+652.9464,D0011,device_state,C11,,,to_test,,,
+652.9464,D0011,arm_state,C11,,,to_test,task_accepted,,
+652.9464,D0011,transfer_accepted,C11,T(3-1),,to_test,task_accepted,,
+652.9464,D0011,arm_state,C11,,,to_test,moving_to_source,,
+652.9464,D0011,arm_movement_start,C12,C11,,to_test,moving_to_source,0.2556,manhattan_distance=1;loaded=false
+653.202,D0011,arm_movement_complete,C12,C11,,to_test,moving_to_source,0.2556,manhattan_distance=1;loaded=false
+653.202,D0011,arm_state,C11,,,to_test,picking,,
+653.202,D0011,resource_released,,,C11,to_test,,,
+653.202,D0011,device_picked,C11,Arm,C11,to_test,picking,,
+653.202,D0011,arm_state,Arm,,,to_test,moving_to_destination,,
+653.202,D0011,arm_movement_start,C11,T(3-1),,to_test,moving_to_destination,1.2426,manhattan_distance=5;loaded=true
+654.4445,D0011,arm_movement_complete,C11,T(3-1),,to_test,moving_to_destination,1.2426,manhattan_distance=5;loaded=true
+654.4445,D0011,arm_state,Arm,,,to_test,placing,,
+654.4445,D0011,device_placed,,T(3-1),T(3-1),to_test,,,
+654.4445,D0011,transfer_complete,C11,T(3-1),,to_test,placing,,
+654.4445,D0011,arm_state,T(3-1),,,to_test,idle,,
+654.4445,D0011,testing_start,T(3-1),,,testing,,,
+654.4445,D0011,testing_duration_sampled,,,T(3-1),testing,,7.2162,
+661.6607,D0011,testing_complete,T(3-1),,,tested,,,
+661.6607,D0011,arm_state,T(3-1),,,tested,task_accepted,,
+661.6607,D0011,transfer_accepted,T(3-1),Done Rack,,tested,task_accepted,,
+661.6607,D0011,arm_state,T(3-1),,,tested,moving_to_source,,
+661.6607,D0011,arm_movement_start,T(3-1),T(3-1),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+661.6607,D0011,arm_movement_complete,T(3-1),T(3-1),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+661.6607,D0011,arm_state,T(3-1),,,tested,picking,,
+661.6607,D0011,resource_released,,,T(3-1),tested,,,
+661.6607,D0011,device_picked,T(3-1),Arm,T(3-1),tested,picking,,
+661.6607,D0011,arm_state,Arm,,,tested,moving_to_destination,,
+661.6607,D0011,arm_movement_start,T(3-1),Done Rack,,tested,moving_to_destination,2.488,manhattan_distance=10;loaded=true
+664.1487,D0011,arm_movement_complete,T(3-1),Done Rack,,tested,moving_to_destination,2.488,manhattan_distance=10;loaded=true
+664.1487,D0011,arm_state,Arm,,,tested,placing,,
+664.1487,D0011,device_placed,,Done Rack,,tested,,,
+664.1487,D0011,transfer_complete,T(3-1),Done Rack,,tested,placing,,
+664.1487,D0011,arm_state,Done Rack,,,tested,idle,,
+664.1487,D0011,device_completed,Done Rack,,,completed,,,
+665.1012,D0012,charging_complete,C12,,,charged,,,
+665.1012,D0012,device_state,C12,,,waiting_for_test,,,
+665.1012,D0012,resource_reserved,,T(3-2),T(3-2),waiting_for_test,,,stage=test
+665.1012,D0012,device_state,C12,,,to_test,,,
+665.1012,D0012,arm_state,C12,,,to_test,task_accepted,,
+665.1012,D0012,transfer_accepted,C12,T(3-2),,to_test,task_accepted,,
+665.1012,D0012,arm_state,C12,,,to_test,moving_to_source,,
+665.1012,D0012,arm_movement_start,Done Rack,C12,,to_test,moving_to_source,2.9517,manhattan_distance=12;loaded=false
+668.0529,D0012,arm_movement_complete,Done Rack,C12,,to_test,moving_to_source,2.9517,manhattan_distance=12;loaded=false
+668.0529,D0012,arm_state,C12,,,to_test,picking,,
+668.0529,D0012,resource_released,,,C12,to_test,,,
+668.0529,D0012,device_picked,C12,Arm,C12,to_test,picking,,
+668.0529,D0012,arm_state,Arm,,,to_test,moving_to_destination,,
+668.0529,D0012,arm_movement_start,C12,T(3-2),,to_test,moving_to_destination,1.2578,manhattan_distance=5;loaded=true
+669.3108,D0012,arm_movement_complete,C12,T(3-2),,to_test,moving_to_destination,1.2578,manhattan_distance=5;loaded=true
+669.3108,D0012,arm_state,Arm,,,to_test,placing,,
+669.3108,D0012,device_placed,,T(3-2),T(3-2),to_test,,,
+669.3108,D0012,transfer_complete,C12,T(3-2),,to_test,placing,,
+669.3108,D0012,arm_state,T(3-2),,,to_test,idle,,
+669.3108,D0012,testing_start,T(3-2),,,testing,,,
+669.3108,D0012,testing_duration_sampled,,,T(3-2),testing,,14.238,
+683.5488,D0012,testing_complete,T(3-2),,,tested,,,
+683.5488,D0012,arm_state,T(3-2),,,tested,task_accepted,,
+683.5488,D0012,transfer_accepted,T(3-2),Done Rack,,tested,task_accepted,,
+683.5488,D0012,arm_state,T(3-2),,,tested,moving_to_source,,
+683.5488,D0012,arm_movement_start,T(3-2),T(3-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+683.5488,D0012,arm_movement_complete,T(3-2),T(3-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+683.5488,D0012,arm_state,T(3-2),,,tested,picking,,
+683.5488,D0012,resource_released,,,T(3-2),tested,,,
+683.5488,D0012,device_picked,T(3-2),Arm,T(3-2),tested,picking,,
+683.5488,D0012,arm_state,Arm,,,tested,moving_to_destination,,
+683.5488,D0012,arm_movement_start,T(3-2),Done Rack,,tested,moving_to_destination,2.2665,manhattan_distance=9;loaded=true
+685.8152,D0012,arm_movement_complete,T(3-2),Done Rack,,tested,moving_to_destination,2.2665,manhattan_distance=9;loaded=true
+685.8152,D0012,arm_state,Arm,,,tested,placing,,
+685.8152,D0012,device_placed,,Done Rack,,tested,,,
+685.8152,D0012,transfer_complete,T(3-2),Done Rack,,tested,placing,,
+685.8152,D0012,arm_state,Done Rack,,,tested,idle,,
+685.8152,D0012,device_completed,Done Rack,,,completed,,,
+705.4557,D0013,arrival,,Idle Rack,,arrived,,,
+705.4557,D0013,device_state,Idle Rack,,,waiting_for_charger,,,
+705.4557,D0013,resource_reserved,,C13,C13,waiting_for_charger,,,stage=charger
+705.4557,D0013,device_state,Idle Rack,,,to_charger,,,
+705.4557,D0013,arm_state,Idle Rack,,,to_charger,task_accepted,,
+705.4557,D0013,transfer_accepted,Idle Rack,C13,,to_charger,task_accepted,,
+705.4557,D0013,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+705.4557,D0013,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.5713,manhattan_distance=14;loaded=false
+709.027,D0013,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.5713,manhattan_distance=14;loaded=false
+709.027,D0013,arm_state,Idle Rack,,,to_charger,picking,,
+709.027,D0013,device_picked,Idle Rack,Arm,,to_charger,picking,,
+709.027,D0013,arm_state,Arm,,,to_charger,moving_to_destination,,
+709.027,D0013,arm_movement_start,Idle Rack,C13,,to_charger,moving_to_destination,0.9559,manhattan_distance=4;loaded=true
+709.9829,D0013,arm_movement_complete,Idle Rack,C13,,to_charger,moving_to_destination,0.9559,manhattan_distance=4;loaded=true
+709.9829,D0013,arm_state,Arm,,,to_charger,placing,,
+709.9829,D0013,device_placed,,C13,C13,to_charger,,,
+709.9829,D0013,transfer_complete,Idle Rack,C13,,to_charger,placing,,
+709.9829,D0013,arm_state,C13,,,to_charger,idle,,
+709.9829,D0013,charging_start,C13,,,charging,,,
+709.9829,D0013,charging_duration_sampled,,,C13,charging,,34.4007,
+722.2824,D0014,arrival,,Idle Rack,,arrived,,,
+722.2824,D0014,device_state,Idle Rack,,,waiting_for_charger,,,
+722.2824,D0014,resource_reserved,,C14,C14,waiting_for_charger,,,stage=charger
+722.2824,D0014,device_state,Idle Rack,,,to_charger,,,
+722.2824,D0014,arm_state,Idle Rack,,,to_charger,task_accepted,,
+722.2824,D0014,transfer_accepted,Idle Rack,C14,,to_charger,task_accepted,,
+722.2824,D0014,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+722.2824,D0014,arm_movement_start,C13,Idle Rack,,to_charger,moving_to_source,0.9741,manhattan_distance=4;loaded=false
+723.2565,D0014,arm_movement_complete,C13,Idle Rack,,to_charger,moving_to_source,0.9741,manhattan_distance=4;loaded=false
+723.2565,D0014,arm_state,Idle Rack,,,to_charger,picking,,
+723.2565,D0014,device_picked,Idle Rack,Arm,,to_charger,picking,,
+723.2565,D0014,arm_state,Arm,,,to_charger,moving_to_destination,,
+723.2565,D0014,arm_movement_start,Idle Rack,C14,,to_charger,moving_to_destination,1.2714,manhattan_distance=5;loaded=true
+724.528,D0014,arm_movement_complete,Idle Rack,C14,,to_charger,moving_to_destination,1.2714,manhattan_distance=5;loaded=true
+724.528,D0014,arm_state,Arm,,,to_charger,placing,,
+724.528,D0014,device_placed,,C14,C14,to_charger,,,
+724.528,D0014,transfer_complete,Idle Rack,C14,,to_charger,placing,,
+724.528,D0014,arm_state,C14,,,to_charger,idle,,
+724.528,D0014,charging_start,C14,,,charging,,,
+724.528,D0014,charging_duration_sampled,,,C14,charging,,18.2899,
+738.9214,D0015,arrival,,Idle Rack,,arrived,,,
+738.9214,D0015,device_state,Idle Rack,,,waiting_for_charger,,,
+738.9214,D0015,resource_reserved,,C15,C15,waiting_for_charger,,,stage=charger
+738.9214,D0015,device_state,Idle Rack,,,to_charger,,,
+738.9214,D0015,arm_state,Idle Rack,,,to_charger,task_accepted,,
+738.9214,D0015,transfer_accepted,Idle Rack,C15,,to_charger,task_accepted,,
+738.9214,D0015,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+738.9214,D0015,arm_movement_start,C14,Idle Rack,,to_charger,moving_to_source,1.2438,manhattan_distance=5;loaded=false
+740.1652,D0015,arm_movement_complete,C14,Idle Rack,,to_charger,moving_to_source,1.2438,manhattan_distance=5;loaded=false
+740.1652,D0015,arm_state,Idle Rack,,,to_charger,picking,,
+740.1652,D0015,device_picked,Idle Rack,Arm,,to_charger,picking,,
+740.1652,D0015,arm_state,Arm,,,to_charger,moving_to_destination,,
+740.1652,D0015,arm_movement_start,Idle Rack,C15,,to_charger,moving_to_destination,1.449,manhattan_distance=6;loaded=true
+741.6143,D0015,arm_movement_complete,Idle Rack,C15,,to_charger,moving_to_destination,1.449,manhattan_distance=6;loaded=true
+741.6143,D0015,arm_state,Arm,,,to_charger,placing,,
+741.6143,D0015,device_placed,,C15,C15,to_charger,,,
+741.6143,D0015,transfer_complete,Idle Rack,C15,,to_charger,placing,,
+741.6143,D0015,arm_state,C15,,,to_charger,idle,,
+741.6143,D0015,charging_start,C15,,,charging,,,
+741.6143,D0015,charging_duration_sampled,,,C15,charging,,3.1664,
+742.8179,D0014,charging_complete,C14,,,charged,,,
+742.8179,D0014,device_state,C14,,,waiting_for_test,,,
+742.8179,D0014,resource_reserved,,T(3-3),T(3-3),waiting_for_test,,,stage=test
+742.8179,D0014,device_state,C14,,,to_test,,,
+742.8179,D0014,arm_state,C14,,,to_test,task_accepted,,
+742.8179,D0014,transfer_accepted,C14,T(3-3),,to_test,task_accepted,,
+742.8179,D0014,arm_state,C14,,,to_test,moving_to_source,,
+742.8179,D0014,arm_movement_start,C15,C14,,to_test,moving_to_source,0.2536,manhattan_distance=1;loaded=false
+743.0715,D0014,arm_movement_complete,C15,C14,,to_test,moving_to_source,0.2536,manhattan_distance=1;loaded=false
+743.0715,D0014,arm_state,C14,,,to_test,picking,,
+743.0715,D0014,resource_released,,,C14,to_test,,,
+743.0715,D0014,device_picked,C14,Arm,C14,to_test,picking,,
+743.0715,D0014,arm_state,Arm,,,to_test,moving_to_destination,,
+743.0715,D0014,arm_movement_start,C14,T(3-3),,to_test,moving_to_destination,2.2792,manhattan_distance=9;loaded=true
+744.3836,D0013,charging_complete,C13,,,charged,,,
+744.3836,D0013,device_state,C13,,,waiting_for_test,,,
+744.3836,D0013,resource_reserved,,T(3-4),T(3-4),waiting_for_test,,,stage=test
+744.3836,D0013,device_state,C13,,,to_test,,,
+744.3836,D0013,resource_wait_start,C13,T(3-4),,to_test,,,waiting_for=arm
+744.7807,D0015,charging_complete,C15,,,charged,,,
+744.7807,D0015,device_state,C15,,,waiting_for_test,,,
+744.7807,D0015,resource_reserved,,T(3-5),T(3-5),waiting_for_test,,,stage=test
+744.7807,D0015,device_state,C15,,,to_test,,,
+744.7807,D0015,resource_wait_start,C15,T(3-5),,to_test,,,waiting_for=arm
+745.3506,D0014,arm_movement_complete,C14,T(3-3),,to_test,moving_to_destination,2.2792,manhattan_distance=9;loaded=true
+745.3506,D0014,arm_state,Arm,,,to_test,placing,,
+745.3506,D0014,device_placed,,T(3-3),T(3-3),to_test,,,
+745.3506,D0014,transfer_complete,C14,T(3-3),,to_test,placing,,
+745.3506,D0014,arm_state,T(3-3),,,to_test,idle,,
+745.3506,D0014,testing_start,T(3-3),,,testing,,,
+745.3506,D0014,testing_duration_sampled,,,T(3-3),testing,,25.9969,
+745.3506,D0013,resource_wait_end,C13,T(3-4),,to_test,,0.967,waited_for=arm
+745.3506,D0013,arm_state,C13,,,to_test,task_accepted,,
+745.3506,D0013,transfer_accepted,C13,T(3-4),,to_test,task_accepted,,
+745.3506,D0013,arm_state,C13,,,to_test,moving_to_source,,
+745.3506,D0013,arm_movement_start,T(3-3),C13,,to_test,moving_to_source,2.4329,manhattan_distance=10;loaded=false
+747.7835,D0013,arm_movement_complete,T(3-3),C13,,to_test,moving_to_source,2.4329,manhattan_distance=10;loaded=false
+747.7835,D0013,arm_state,C13,,,to_test,picking,,
+747.7835,D0013,resource_released,,,C13,to_test,,,
+747.7835,D0013,device_picked,C13,Arm,C13,to_test,picking,,
+747.7835,D0013,arm_state,Arm,,,to_test,moving_to_destination,,
+747.7835,D0013,arm_movement_start,C13,T(3-4),,to_test,moving_to_destination,2.8234,manhattan_distance=11;loaded=true
+750.6069,D0013,arm_movement_complete,C13,T(3-4),,to_test,moving_to_destination,2.8234,manhattan_distance=11;loaded=true
+750.6069,D0013,arm_state,Arm,,,to_test,placing,,
+750.6069,D0013,device_placed,,T(3-4),T(3-4),to_test,,,
+750.6069,D0013,transfer_complete,C13,T(3-4),,to_test,placing,,
+750.6069,D0013,arm_state,T(3-4),,,to_test,idle,,
+750.6069,D0013,testing_start,T(3-4),,,testing,,,
+750.6069,D0013,testing_duration_sampled,,,T(3-4),testing,,34.7762,
+750.6069,D0015,resource_wait_end,C15,T(3-5),,to_test,,5.8263,waited_for=arm
+750.6069,D0015,arm_state,C15,,,to_test,task_accepted,,
+750.6069,D0015,transfer_accepted,C15,T(3-5),,to_test,task_accepted,,
+750.6069,D0015,arm_state,C15,,,to_test,moving_to_source,,
+750.6069,D0015,arm_movement_start,T(3-4),C15,,to_test,moving_to_source,2.1762,manhattan_distance=9;loaded=false
+752.7831,D0015,arm_movement_complete,T(3-4),C15,,to_test,moving_to_source,2.1762,manhattan_distance=9;loaded=false
+752.7831,D0015,arm_state,C15,,,to_test,picking,,
+752.7831,D0015,resource_released,,,C15,to_test,,,
+752.7831,D0015,device_picked,C15,Arm,C15,to_test,picking,,
+752.7831,D0015,arm_state,Arm,,,to_test,moving_to_destination,,
+752.7831,D0015,arm_movement_start,C15,T(3-5),,to_test,moving_to_destination,2.4662,manhattan_distance=10;loaded=true
+755.2493,D0015,arm_movement_complete,C15,T(3-5),,to_test,moving_to_destination,2.4662,manhattan_distance=10;loaded=true
+755.2493,D0015,arm_state,Arm,,,to_test,placing,,
+755.2493,D0015,device_placed,,T(3-5),T(3-5),to_test,,,
+755.2493,D0015,transfer_complete,C15,T(3-5),,to_test,placing,,
+755.2493,D0015,arm_state,T(3-5),,,to_test,idle,,
+755.2493,D0015,testing_start,T(3-5),,,testing,,,
+755.2493,D0015,testing_duration_sampled,,,T(3-5),testing,,12.631,
+767.8803,D0015,testing_complete,T(3-5),,,tested,,,
+767.8803,D0015,arm_state,T(3-5),,,tested,task_accepted,,
+767.8803,D0015,transfer_accepted,T(3-5),Done Rack,,tested,task_accepted,,
+767.8803,D0015,arm_state,T(3-5),,,tested,moving_to_source,,
+767.8803,D0015,arm_movement_start,T(3-5),T(3-5),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+767.8803,D0015,arm_movement_complete,T(3-5),T(3-5),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+767.8803,D0015,arm_state,T(3-5),,,tested,picking,,
+767.8803,D0015,resource_released,,,T(3-5),tested,,,
+767.8803,D0015,device_picked,T(3-5),Arm,T(3-5),tested,picking,,
+767.8803,D0015,arm_state,Arm,,,tested,moving_to_destination,,
+767.8803,D0015,arm_movement_start,T(3-5),Done Rack,,tested,moving_to_destination,1.5197,manhattan_distance=6;loaded=true
+769.4,D0015,arm_movement_complete,T(3-5),Done Rack,,tested,moving_to_destination,1.5197,manhattan_distance=6;loaded=true
+769.4,D0015,arm_state,Arm,,,tested,placing,,
+769.4,D0015,device_placed,,Done Rack,,tested,,,
+769.4,D0015,transfer_complete,T(3-5),Done Rack,,tested,placing,,
+769.4,D0015,arm_state,Done Rack,,,tested,idle,,
+769.4,D0015,device_completed,Done Rack,,,completed,,,
+771.3475,D0014,testing_complete,T(3-3),,,tested,,,
+771.3475,D0014,arm_state,T(3-3),,,tested,task_accepted,,
+771.3475,D0014,transfer_accepted,T(3-3),Done Rack,,tested,task_accepted,,
+771.3475,D0014,arm_state,T(3-3),,,tested,moving_to_source,,
+771.3475,D0014,arm_movement_start,Done Rack,T(3-3),,tested,moving_to_source,1.9745,manhattan_distance=8;loaded=false
+773.322,D0014,arm_movement_complete,Done Rack,T(3-3),,tested,moving_to_source,1.9745,manhattan_distance=8;loaded=false
+773.322,D0014,arm_state,T(3-3),,,tested,picking,,
+773.322,D0014,resource_released,,,T(3-3),tested,,,
+773.322,D0014,device_picked,T(3-3),Arm,T(3-3),tested,picking,,
+773.322,D0014,arm_state,Arm,,,tested,moving_to_destination,,
+773.322,D0014,arm_movement_start,T(3-3),Done Rack,,tested,moving_to_destination,1.9042,manhattan_distance=8;loaded=true
+775.2262,D0014,arm_movement_complete,T(3-3),Done Rack,,tested,moving_to_destination,1.9042,manhattan_distance=8;loaded=true
+775.2262,D0014,arm_state,Arm,,,tested,placing,,
+775.2262,D0014,device_placed,,Done Rack,,tested,,,
+775.2262,D0014,transfer_complete,T(3-3),Done Rack,,tested,placing,,
+775.2262,D0014,arm_state,Done Rack,,,tested,idle,,
+775.2262,D0014,device_completed,Done Rack,,,completed,,,
+785.3831,D0013,testing_complete,T(3-4),,,tested,,,
+785.3831,D0013,arm_state,T(3-4),,,tested,task_accepted,,
+785.3831,D0013,transfer_accepted,T(3-4),Done Rack,,tested,task_accepted,,
+785.3831,D0013,arm_state,T(3-4),,,tested,moving_to_source,,
+785.3831,D0013,arm_movement_start,Done Rack,T(3-4),,tested,moving_to_source,1.7186,manhattan_distance=7;loaded=false
+787.1017,D0013,arm_movement_complete,Done Rack,T(3-4),,tested,moving_to_source,1.7186,manhattan_distance=7;loaded=false
+787.1017,D0013,arm_state,T(3-4),,,tested,picking,,
+787.1017,D0013,resource_released,,,T(3-4),tested,,,
+787.1017,D0013,device_picked,T(3-4),Arm,T(3-4),tested,picking,,
+787.1017,D0013,arm_state,Arm,,,tested,moving_to_destination,,
+787.1017,D0013,arm_movement_start,T(3-4),Done Rack,,tested,moving_to_destination,1.6841,manhattan_distance=7;loaded=true
+788.7858,D0013,arm_movement_complete,T(3-4),Done Rack,,tested,moving_to_destination,1.6841,manhattan_distance=7;loaded=true
+788.7858,D0013,arm_state,Arm,,,tested,placing,,
+788.7858,D0013,device_placed,,Done Rack,,tested,,,
+788.7858,D0013,transfer_complete,T(3-4),Done Rack,,tested,placing,,
+788.7858,D0013,arm_state,Done Rack,,,tested,idle,,
+788.7858,D0013,device_completed,Done Rack,,,completed,,,
+799.631,D0016,arrival,,Idle Rack,,arrived,,,
+799.631,D0016,device_state,Idle Rack,,,waiting_for_charger,,,
+799.631,D0016,resource_reserved,,C16,C16,waiting_for_charger,,,stage=charger
+799.631,D0016,device_state,Idle Rack,,,to_charger,,,
+799.631,D0016,arm_state,Idle Rack,,,to_charger,task_accepted,,
+799.631,D0016,transfer_accepted,Idle Rack,C16,,to_charger,task_accepted,,
+799.631,D0016,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+799.631,D0016,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.5923,manhattan_distance=14;loaded=false
+803.2233,D0016,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.5923,manhattan_distance=14;loaded=false
+803.2233,D0016,arm_state,Idle Rack,,,to_charger,picking,,
+803.2233,D0016,device_picked,Idle Rack,Arm,,to_charger,picking,,
+803.2233,D0016,arm_state,Arm,,,to_charger,moving_to_destination,,
+803.2233,D0016,arm_movement_start,Idle Rack,C16,,to_charger,moving_to_destination,1.7186,manhattan_distance=7;loaded=true
+804.9419,D0016,arm_movement_complete,Idle Rack,C16,,to_charger,moving_to_destination,1.7186,manhattan_distance=7;loaded=true
+804.9419,D0016,arm_state,Arm,,,to_charger,placing,,
+804.9419,D0016,device_placed,,C16,C16,to_charger,,,
+804.9419,D0016,transfer_complete,Idle Rack,C16,,to_charger,placing,,
+804.9419,D0016,arm_state,C16,,,to_charger,idle,,
+804.9419,D0016,charging_start,C16,,,charging,,,
+804.9419,D0016,charging_duration_sampled,,,C16,charging,,57.1188,
+826.7123,D0017,arrival,,Idle Rack,,arrived,,,
+826.7123,D0017,device_state,Idle Rack,,,waiting_for_charger,,,
+826.7123,D0017,resource_reserved,,C17,C17,waiting_for_charger,,,stage=charger
+826.7123,D0017,device_state,Idle Rack,,,to_charger,,,
+826.7123,D0017,arm_state,Idle Rack,,,to_charger,task_accepted,,
+826.7123,D0017,transfer_accepted,Idle Rack,C17,,to_charger,task_accepted,,
+826.7123,D0017,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+826.7123,D0017,arm_movement_start,C16,Idle Rack,,to_charger,moving_to_source,1.8245,manhattan_distance=7;loaded=false
+828.5367,D0017,arm_movement_complete,C16,Idle Rack,,to_charger,moving_to_source,1.8245,manhattan_distance=7;loaded=false
+828.5367,D0017,arm_state,Idle Rack,,,to_charger,picking,,
+828.5367,D0017,device_picked,Idle Rack,Arm,,to_charger,picking,,
+828.5367,D0017,arm_state,Arm,,,to_charger,moving_to_destination,,
+828.5367,D0017,arm_movement_start,Idle Rack,C17,,to_charger,moving_to_destination,2.0456,manhattan_distance=8;loaded=true
+830.5823,D0017,arm_movement_complete,Idle Rack,C17,,to_charger,moving_to_destination,2.0456,manhattan_distance=8;loaded=true
+830.5823,D0017,arm_state,Arm,,,to_charger,placing,,
+830.5823,D0017,device_placed,,C17,C17,to_charger,,,
+830.5823,D0017,transfer_complete,Idle Rack,C17,,to_charger,placing,,
+830.5823,D0017,arm_state,C17,,,to_charger,idle,,
+830.5823,D0017,charging_start,C17,,,charging,,,
+830.5823,D0017,charging_duration_sampled,,,C17,charging,,11.7004,
+842.2827,D0017,charging_complete,C17,,,charged,,,
+842.2827,D0017,device_state,C17,,,waiting_for_test,,,
+842.2827,D0017,resource_reserved,,T(4-1),T(4-1),waiting_for_test,,,stage=test
+842.2827,D0017,device_state,C17,,,to_test,,,
+842.2827,D0017,arm_state,C17,,,to_test,task_accepted,,
+842.2827,D0017,transfer_accepted,C17,T(4-1),,to_test,task_accepted,,
+842.2827,D0017,arm_state,C17,,,to_test,moving_to_source,,
+842.2827,D0017,arm_movement_start,C17,C17,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+842.2827,D0017,arm_movement_complete,C17,C17,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+842.2827,D0017,arm_state,C17,,,to_test,picking,,
+842.2827,D0017,resource_released,,,C17,to_test,,,
+842.2827,D0017,device_picked,C17,Arm,C17,to_test,picking,,
+842.2827,D0017,arm_state,Arm,,,to_test,moving_to_destination,,
+842.2827,D0017,arm_movement_start,C17,T(4-1),,to_test,moving_to_destination,1.2369,manhattan_distance=5;loaded=true
+843.5197,D0017,arm_movement_complete,C17,T(4-1),,to_test,moving_to_destination,1.2369,manhattan_distance=5;loaded=true
+843.5197,D0017,arm_state,Arm,,,to_test,placing,,
+843.5197,D0017,device_placed,,T(4-1),T(4-1),to_test,,,
+843.5197,D0017,transfer_complete,C17,T(4-1),,to_test,placing,,
+843.5197,D0017,arm_state,T(4-1),,,to_test,idle,,
+843.5197,D0017,testing_start,T(4-1),,,testing,,,
+843.5197,D0017,testing_duration_sampled,,,T(4-1),testing,,9.4709,
+852.9905,D0017,testing_complete,T(4-1),,,tested,,,
+852.9905,D0017,arm_state,T(4-1),,,tested,task_accepted,,
+852.9905,D0017,transfer_accepted,T(4-1),Done Rack,,tested,task_accepted,,
+852.9905,D0017,arm_state,T(4-1),,,tested,moving_to_source,,
+852.9905,D0017,arm_movement_start,T(4-1),T(4-1),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+852.9905,D0017,arm_movement_complete,T(4-1),T(4-1),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+852.9905,D0017,arm_state,T(4-1),,,tested,picking,,
+852.9905,D0017,resource_released,,,T(4-1),tested,,,
+852.9905,D0017,device_picked,T(4-1),Arm,T(4-1),tested,picking,,
+852.9905,D0017,arm_state,Arm,,,tested,moving_to_destination,,
+852.9905,D0017,arm_movement_start,T(4-1),Done Rack,,tested,moving_to_destination,2.6189,manhattan_distance=11;loaded=true
+855.6094,D0017,arm_movement_complete,T(4-1),Done Rack,,tested,moving_to_destination,2.6189,manhattan_distance=11;loaded=true
+855.6094,D0017,arm_state,Arm,,,tested,placing,,
+855.6094,D0017,device_placed,,Done Rack,,tested,,,
+855.6094,D0017,transfer_complete,T(4-1),Done Rack,,tested,placing,,
+855.6094,D0017,arm_state,Done Rack,,,tested,idle,,
+855.6094,D0017,device_completed,Done Rack,,,completed,,,
+862.0607,D0016,charging_complete,C16,,,charged,,,
+862.0607,D0016,device_state,C16,,,waiting_for_test,,,
+862.0607,D0016,resource_reserved,,T(4-2),T(4-2),waiting_for_test,,,stage=test
+862.0607,D0016,device_state,C16,,,to_test,,,
+862.0607,D0016,arm_state,C16,,,to_test,task_accepted,,
+862.0607,D0016,transfer_accepted,C16,T(4-2),,to_test,task_accepted,,
+862.0607,D0016,arm_state,C16,,,to_test,moving_to_source,,
+862.0607,D0016,arm_movement_start,Done Rack,C16,,to_test,moving_to_source,3.6748,manhattan_distance=15;loaded=false
+865.7355,D0016,arm_movement_complete,Done Rack,C16,,to_test,moving_to_source,3.6748,manhattan_distance=15;loaded=false
+865.7355,D0016,arm_state,C16,,,to_test,picking,,
+865.7355,D0016,resource_released,,,C16,to_test,,,
+865.7355,D0016,device_picked,C16,Arm,C16,to_test,picking,,
+865.7355,D0016,arm_state,Arm,,,to_test,moving_to_destination,,
+865.7355,D0016,arm_movement_start,C16,T(4-2),,to_test,moving_to_destination,1.7029,manhattan_distance=7;loaded=true
+867.4384,D0016,arm_movement_complete,C16,T(4-2),,to_test,moving_to_destination,1.7029,manhattan_distance=7;loaded=true
+867.4384,D0016,arm_state,Arm,,,to_test,placing,,
+867.4384,D0016,device_placed,,T(4-2),T(4-2),to_test,,,
+867.4384,D0016,transfer_complete,C16,T(4-2),,to_test,placing,,
+867.4384,D0016,arm_state,T(4-2),,,to_test,idle,,
+867.4384,D0016,testing_start,T(4-2),,,testing,,,
+867.4384,D0016,testing_duration_sampled,,,T(4-2),testing,,3.58,
+871.0185,D0016,testing_complete,T(4-2),,,tested,,,
+871.0185,D0016,arm_state,T(4-2),,,tested,task_accepted,,
+871.0185,D0016,transfer_accepted,T(4-2),Done Rack,,tested,task_accepted,,
+871.0185,D0016,arm_state,T(4-2),,,tested,moving_to_source,,
+871.0185,D0016,arm_movement_start,T(4-2),T(4-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+871.0185,D0016,arm_movement_complete,T(4-2),T(4-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+871.0185,D0016,arm_state,T(4-2),,,tested,picking,,
+871.0185,D0016,resource_released,,,T(4-2),tested,,,
+871.0185,D0016,device_picked,T(4-2),Arm,T(4-2),tested,picking,,
+871.0185,D0016,arm_state,Arm,,,tested,moving_to_destination,,
+871.0185,D0016,arm_movement_start,T(4-2),Done Rack,,tested,moving_to_destination,2.4439,manhattan_distance=10;loaded=true
+873.4624,D0016,arm_movement_complete,T(4-2),Done Rack,,tested,moving_to_destination,2.4439,manhattan_distance=10;loaded=true
+873.4624,D0016,arm_state,Arm,,,tested,placing,,
+873.4624,D0016,device_placed,,Done Rack,,tested,,,
+873.4624,D0016,transfer_complete,T(4-2),Done Rack,,tested,placing,,
+873.4624,D0016,arm_state,Done Rack,,,tested,idle,,
+873.4624,D0016,device_completed,Done Rack,,,completed,,,
+906.2925,D0018,arrival,,Idle Rack,,arrived,,,
+906.2925,D0018,device_state,Idle Rack,,,waiting_for_charger,,,
+906.2925,D0018,resource_reserved,,C18,C18,waiting_for_charger,,,stage=charger
+906.2925,D0018,device_state,Idle Rack,,,to_charger,,,
+906.2925,D0018,arm_state,Idle Rack,,,to_charger,task_accepted,,
+906.2925,D0018,transfer_accepted,Idle Rack,C18,,to_charger,task_accepted,,
+906.2925,D0018,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+906.2925,D0018,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.4345,manhattan_distance=14;loaded=false
+909.727,D0018,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.4345,manhattan_distance=14;loaded=false
+909.727,D0018,arm_state,Idle Rack,,,to_charger,picking,,
+909.727,D0018,device_picked,Idle Rack,Arm,,to_charger,picking,,
+909.727,D0018,arm_state,Arm,,,to_charger,moving_to_destination,,
+909.727,D0018,arm_movement_start,Idle Rack,C18,,to_charger,moving_to_destination,2.3144,manhattan_distance=9;loaded=true
+912.0413,D0018,arm_movement_complete,Idle Rack,C18,,to_charger,moving_to_destination,2.3144,manhattan_distance=9;loaded=true
+912.0413,D0018,arm_state,Arm,,,to_charger,placing,,
+912.0413,D0018,device_placed,,C18,C18,to_charger,,,
+912.0413,D0018,transfer_complete,Idle Rack,C18,,to_charger,placing,,
+912.0413,D0018,arm_state,C18,,,to_charger,idle,,
+912.0413,D0018,charging_start,C18,,,charging,,,
+912.0413,D0018,charging_duration_sampled,,,C18,charging,,92.1627,
+948.0874,D0019,arrival,,Idle Rack,,arrived,,,
+948.0874,D0019,device_state,Idle Rack,,,waiting_for_charger,,,
+948.0874,D0019,resource_reserved,,C19,C19,waiting_for_charger,,,stage=charger
+948.0874,D0019,device_state,Idle Rack,,,to_charger,,,
+948.0874,D0019,arm_state,Idle Rack,,,to_charger,task_accepted,,
+948.0874,D0019,transfer_accepted,Idle Rack,C19,,to_charger,task_accepted,,
+948.0874,D0019,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+948.0874,D0019,arm_movement_start,C18,Idle Rack,,to_charger,moving_to_source,2.2457,manhattan_distance=9;loaded=false
+950.333,D0019,arm_movement_complete,C18,Idle Rack,,to_charger,moving_to_source,2.2457,manhattan_distance=9;loaded=false
+950.333,D0019,arm_state,Idle Rack,,,to_charger,picking,,
+950.333,D0019,device_picked,Idle Rack,Arm,,to_charger,picking,,
+950.333,D0019,arm_state,Arm,,,to_charger,moving_to_destination,,
+950.333,D0019,arm_movement_start,Idle Rack,C19,,to_charger,moving_to_destination,1.2484,manhattan_distance=5;loaded=true
+951.5814,D0019,arm_movement_complete,Idle Rack,C19,,to_charger,moving_to_destination,1.2484,manhattan_distance=5;loaded=true
+951.5814,D0019,arm_state,Arm,,,to_charger,placing,,
+951.5814,D0019,device_placed,,C19,C19,to_charger,,,
+951.5814,D0019,transfer_complete,Idle Rack,C19,,to_charger,placing,,
+951.5814,D0019,arm_state,C19,,,to_charger,idle,,
+951.5814,D0019,charging_start,C19,,,charging,,,
+951.5814,D0019,charging_duration_sampled,,,C19,charging,,28.0709,
+979.6523,D0019,charging_complete,C19,,,charged,,,
+979.6523,D0019,device_state,C19,,,waiting_for_test,,,
+979.6523,D0019,resource_reserved,,T(4-3),T(4-3),waiting_for_test,,,stage=test
+979.6523,D0019,device_state,C19,,,to_test,,,
+979.6523,D0019,arm_state,C19,,,to_test,task_accepted,,
+979.6523,D0019,transfer_accepted,C19,T(4-3),,to_test,task_accepted,,
+979.6523,D0019,arm_state,C19,,,to_test,moving_to_source,,
+979.6523,D0019,arm_movement_start,C19,C19,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+979.6523,D0019,arm_movement_complete,C19,C19,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+979.6523,D0019,arm_state,C19,,,to_test,picking,,
+979.6523,D0019,resource_released,,,C19,to_test,,,
+979.6523,D0019,device_picked,C19,Arm,C19,to_test,picking,,
+979.6523,D0019,arm_state,Arm,,,to_test,moving_to_destination,,
+979.6523,D0019,arm_movement_start,C19,T(4-3),,to_test,moving_to_destination,2.5844,manhattan_distance=10;loaded=true
+982.2367,D0019,arm_movement_complete,C19,T(4-3),,to_test,moving_to_destination,2.5844,manhattan_distance=10;loaded=true
+982.2367,D0019,arm_state,Arm,,,to_test,placing,,
+982.2367,D0019,device_placed,,T(4-3),T(4-3),to_test,,,
+982.2367,D0019,transfer_complete,C19,T(4-3),,to_test,placing,,
+982.2367,D0019,arm_state,T(4-3),,,to_test,idle,,
+982.2367,D0019,testing_start,T(4-3),,,testing,,,
+982.2367,D0019,testing_duration_sampled,,,T(4-3),testing,,4.4349,
+986.6716,D0019,testing_complete,T(4-3),,,tested,,,
+986.6716,D0019,arm_state,T(4-3),,,tested,task_accepted,,
+986.6716,D0019,transfer_accepted,T(4-3),Done Rack,,tested,task_accepted,,
+986.6716,D0019,arm_state,T(4-3),,,tested,moving_to_source,,
+986.6716,D0019,arm_movement_start,T(4-3),T(4-3),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+986.6716,D0019,arm_movement_complete,T(4-3),T(4-3),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+986.6716,D0019,arm_state,T(4-3),,,tested,picking,,
+986.6716,D0019,resource_released,,,T(4-3),tested,,,
+986.6716,D0019,device_picked,T(4-3),Arm,T(4-3),tested,picking,,
+986.6716,D0019,arm_state,Arm,,,tested,moving_to_destination,,
+986.6716,D0019,arm_movement_start,T(4-3),Done Rack,,tested,moving_to_destination,2.2547,manhattan_distance=9;loaded=true
+988.7033,D0020,arrival,,Idle Rack,,arrived,,,
+988.7033,D0020,device_state,Idle Rack,,,waiting_for_charger,,,
+988.7033,D0020,resource_reserved,,C20,C20,waiting_for_charger,,,stage=charger
+988.7033,D0020,device_state,Idle Rack,,,to_charger,,,
+988.7033,D0020,resource_wait_start,Idle Rack,C20,,to_charger,,,waiting_for=arm
+988.9263,D0019,arm_movement_complete,T(4-3),Done Rack,,tested,moving_to_destination,2.2547,manhattan_distance=9;loaded=true
+988.9263,D0019,arm_state,Arm,,,tested,placing,,
+988.9263,D0019,device_placed,,Done Rack,,tested,,,
+988.9263,D0019,transfer_complete,T(4-3),Done Rack,,tested,placing,,
+988.9263,D0019,arm_state,Done Rack,,,tested,idle,,
+988.9263,D0019,device_completed,Done Rack,,,completed,,,
+988.9263,D0020,resource_wait_end,Idle Rack,C20,,to_charger,,0.223,waited_for=arm
+988.9263,D0020,arm_state,Idle Rack,,,to_charger,task_accepted,,
+988.9263,D0020,transfer_accepted,Idle Rack,C20,,to_charger,task_accepted,,
+988.9263,D0020,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+988.9263,D0020,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.3345,manhattan_distance=14;loaded=false
+992.2608,D0020,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.3345,manhattan_distance=14;loaded=false
+992.2608,D0020,arm_state,Idle Rack,,,to_charger,picking,,
+992.2608,D0020,device_picked,Idle Rack,Arm,,to_charger,picking,,
+992.2608,D0020,arm_state,Arm,,,to_charger,moving_to_destination,,
+992.2608,D0020,arm_movement_start,Idle Rack,C20,,to_charger,moving_to_destination,1.4377,manhattan_distance=6;loaded=true
+993.6985,D0020,arm_movement_complete,Idle Rack,C20,,to_charger,moving_to_destination,1.4377,manhattan_distance=6;loaded=true
+993.6985,D0020,arm_state,Arm,,,to_charger,placing,,
+993.6985,D0020,device_placed,,C20,C20,to_charger,,,
+993.6985,D0020,transfer_complete,Idle Rack,C20,,to_charger,placing,,
+993.6985,D0020,arm_state,C20,,,to_charger,idle,,
+993.6985,D0020,charging_start,C20,,,charging,,,
+993.6985,D0020,charging_duration_sampled,,,C20,charging,,12.2562,
+1004.204,D0018,charging_complete,C18,,,charged,,,
+1004.204,D0018,device_state,C18,,,waiting_for_test,,,
+1004.204,D0018,resource_reserved,,T(4-4),T(4-4),waiting_for_test,,,stage=test
+1004.204,D0018,device_state,C18,,,to_test,,,
+1004.204,D0018,arm_state,C18,,,to_test,task_accepted,,
+1004.204,D0018,transfer_accepted,C18,T(4-4),,to_test,task_accepted,,
+1004.204,D0018,arm_state,C18,,,to_test,moving_to_source,,
+1004.204,D0018,arm_movement_start,C20,C18,,to_test,moving_to_source,1.25,manhattan_distance=5;loaded=false
+1005.454,D0018,arm_movement_complete,C20,C18,,to_test,moving_to_source,1.25,manhattan_distance=5;loaded=false
+1005.454,D0018,arm_state,C18,,,to_test,picking,,
+1005.454,D0018,resource_released,,,C18,to_test,,,
+1005.454,D0018,device_picked,C18,Arm,C18,to_test,picking,,
+1005.454,D0018,arm_state,Arm,,,to_test,moving_to_destination,,
+1005.454,D0018,arm_movement_start,C18,T(4-4),,to_test,moving_to_destination,1.7784,manhattan_distance=7;loaded=true
+1005.9547,D0020,charging_complete,C20,,,charged,,,
+1005.9547,D0020,device_state,C20,,,waiting_for_test,,,
+1005.9547,D0020,resource_reserved,,T(4-5),T(4-5),waiting_for_test,,,stage=test
+1005.9547,D0020,device_state,C20,,,to_test,,,
+1005.9547,D0020,resource_wait_start,C20,T(4-5),,to_test,,,waiting_for=arm
+1007.2324,D0018,arm_movement_complete,C18,T(4-4),,to_test,moving_to_destination,1.7784,manhattan_distance=7;loaded=true
+1007.2324,D0018,arm_state,Arm,,,to_test,placing,,
+1007.2324,D0018,device_placed,,T(4-4),T(4-4),to_test,,,
+1007.2324,D0018,transfer_complete,C18,T(4-4),,to_test,placing,,
+1007.2324,D0018,arm_state,T(4-4),,,to_test,idle,,
+1007.2324,D0018,testing_start,T(4-4),,,testing,,,
+1007.2324,D0018,testing_duration_sampled,,,T(4-4),testing,,11.5524,
+1007.2324,D0020,resource_wait_end,C20,T(4-5),,to_test,,1.2777,waited_for=arm
+1007.2324,D0020,arm_state,C20,,,to_test,task_accepted,,
+1007.2324,D0020,transfer_accepted,C20,T(4-5),,to_test,task_accepted,,
+1007.2324,D0020,arm_state,C20,,,to_test,moving_to_source,,
+1007.2324,D0020,arm_movement_start,T(4-4),C20,,to_test,moving_to_source,2.4534,manhattan_distance=10;loaded=false
+1009.6858,D0020,arm_movement_complete,T(4-4),C20,,to_test,moving_to_source,2.4534,manhattan_distance=10;loaded=false
+1009.6858,D0020,arm_state,C20,,,to_test,picking,,
+1009.6858,D0020,resource_released,,,C20,to_test,,,
+1009.6858,D0020,device_picked,C20,Arm,C20,to_test,picking,,
+1009.6858,D0020,arm_state,Arm,,,to_test,moving_to_destination,,
+1009.6858,D0020,arm_movement_start,C20,T(4-5),,to_test,moving_to_destination,2.7699,manhattan_distance=11;loaded=true
+1012.4557,D0020,arm_movement_complete,C20,T(4-5),,to_test,moving_to_destination,2.7699,manhattan_distance=11;loaded=true
+1012.4557,D0020,arm_state,Arm,,,to_test,placing,,
+1012.4557,D0020,device_placed,,T(4-5),T(4-5),to_test,,,
+1012.4557,D0020,transfer_complete,C20,T(4-5),,to_test,placing,,
+1012.4557,D0020,arm_state,T(4-5),,,to_test,idle,,
+1012.4557,D0020,testing_start,T(4-5),,,testing,,,
+1012.4557,D0020,testing_duration_sampled,,,T(4-5),testing,,1.1938,
+1013.6495,D0020,testing_complete,T(4-5),,,tested,,,
+1013.6495,D0020,arm_state,T(4-5),,,tested,task_accepted,,
+1013.6495,D0020,transfer_accepted,T(4-5),Done Rack,,tested,task_accepted,,
+1013.6495,D0020,arm_state,T(4-5),,,tested,moving_to_source,,
+1013.6495,D0020,arm_movement_start,T(4-5),T(4-5),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1013.6495,D0020,arm_movement_complete,T(4-5),T(4-5),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1013.6495,D0020,arm_state,T(4-5),,,tested,picking,,
+1013.6495,D0020,resource_released,,,T(4-5),tested,,,
+1013.6495,D0020,device_picked,T(4-5),Arm,T(4-5),tested,picking,,
+1013.6495,D0020,arm_state,Arm,,,tested,moving_to_destination,,
+1013.6495,D0020,arm_movement_start,T(4-5),Done Rack,,tested,moving_to_destination,1.6678,manhattan_distance=7;loaded=true
+1015.3173,D0020,arm_movement_complete,T(4-5),Done Rack,,tested,moving_to_destination,1.6678,manhattan_distance=7;loaded=true
+1015.3173,D0020,arm_state,Arm,,,tested,placing,,
+1015.3173,D0020,device_placed,,Done Rack,,tested,,,
+1015.3173,D0020,transfer_complete,T(4-5),Done Rack,,tested,placing,,
+1015.3173,D0020,arm_state,Done Rack,,,tested,idle,,
+1015.3173,D0020,device_completed,Done Rack,,,completed,,,
+1018.7848,D0018,testing_complete,T(4-4),,,tested,,,
+1018.7848,D0018,arm_state,T(4-4),,,tested,task_accepted,,
+1018.7848,D0018,transfer_accepted,T(4-4),Done Rack,,tested,task_accepted,,
+1018.7848,D0018,arm_state,T(4-4),,,tested,moving_to_source,,
+1018.7848,D0018,arm_movement_start,Done Rack,T(4-4),,tested,moving_to_source,2.0146,manhattan_distance=8;loaded=false
+1020.7994,D0018,arm_movement_complete,Done Rack,T(4-4),,tested,moving_to_source,2.0146,manhattan_distance=8;loaded=false
+1020.7994,D0018,arm_state,T(4-4),,,tested,picking,,
+1020.7994,D0018,resource_released,,,T(4-4),tested,,,
+1020.7994,D0018,device_picked,T(4-4),Arm,T(4-4),tested,picking,,
+1020.7994,D0018,arm_state,Arm,,,tested,moving_to_destination,,
+1020.7994,D0018,arm_movement_start,T(4-4),Done Rack,,tested,moving_to_destination,2.0771,manhattan_distance=8;loaded=true
+1022.8765,D0018,arm_movement_complete,T(4-4),Done Rack,,tested,moving_to_destination,2.0771,manhattan_distance=8;loaded=true
+1022.8765,D0018,arm_state,Arm,,,tested,placing,,
+1022.8765,D0018,device_placed,,Done Rack,,tested,,,
+1022.8765,D0018,transfer_complete,T(4-4),Done Rack,,tested,placing,,
+1022.8765,D0018,arm_state,Done Rack,,,tested,idle,,
+1022.8765,D0018,device_completed,Done Rack,,,completed,,,
+1024.0036,D0021,arrival,,Idle Rack,,arrived,,,
+1024.0036,D0021,device_state,Idle Rack,,,waiting_for_charger,,,
+1024.0036,D0021,resource_reserved,,C21,C21,waiting_for_charger,,,stage=charger
+1024.0036,D0021,device_state,Idle Rack,,,to_charger,,,
+1024.0036,D0021,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1024.0036,D0021,transfer_accepted,Idle Rack,C21,,to_charger,task_accepted,,
+1024.0036,D0021,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1024.0036,D0021,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6381,manhattan_distance=14;loaded=false
+1027.6417,D0021,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6381,manhattan_distance=14;loaded=false
+1027.6417,D0021,arm_state,Idle Rack,,,to_charger,picking,,
+1027.6417,D0021,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1027.6417,D0021,arm_state,Arm,,,to_charger,moving_to_destination,,
+1027.6417,D0021,arm_movement_start,Idle Rack,C21,,to_charger,moving_to_destination,1.7065,manhattan_distance=7;loaded=true
+1029.3482,D0021,arm_movement_complete,Idle Rack,C21,,to_charger,moving_to_destination,1.7065,manhattan_distance=7;loaded=true
+1029.3482,D0021,arm_state,Arm,,,to_charger,placing,,
+1029.3482,D0021,device_placed,,C21,C21,to_charger,,,
+1029.3482,D0021,transfer_complete,Idle Rack,C21,,to_charger,placing,,
+1029.3482,D0021,arm_state,C21,,,to_charger,idle,,
+1029.3482,D0021,charging_start,C21,,,charging,,,
+1029.3482,D0021,charging_duration_sampled,,,C21,charging,,19.3563,
+1048.7046,D0021,charging_complete,C21,,,charged,,,
+1048.7046,D0021,device_state,C21,,,waiting_for_test,,,
+1048.7046,D0021,resource_reserved,,T(1-2),T(1-2),waiting_for_test,,,stage=test
+1048.7046,D0021,device_state,C21,,,to_test,,,
+1048.7046,D0021,arm_state,C21,,,to_test,task_accepted,,
+1048.7046,D0021,transfer_accepted,C21,T(1-2),,to_test,task_accepted,,
+1048.7046,D0021,arm_state,C21,,,to_test,moving_to_source,,
+1048.7046,D0021,arm_movement_start,C21,C21,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1048.7046,D0021,arm_movement_complete,C21,C21,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1048.7046,D0021,arm_state,C21,,,to_test,picking,,
+1048.7046,D0021,resource_released,,,C21,to_test,,,
+1048.7046,D0021,device_picked,C21,Arm,C21,to_test,picking,,
+1048.7046,D0021,arm_state,Arm,,,to_test,moving_to_destination,,
+1048.7046,D0021,arm_movement_start,C21,T(1-2),,to_test,moving_to_destination,2.612,manhattan_distance=10;loaded=true
+1051.3166,D0021,arm_movement_complete,C21,T(1-2),,to_test,moving_to_destination,2.612,manhattan_distance=10;loaded=true
+1051.3166,D0021,arm_state,Arm,,,to_test,placing,,
+1051.3166,D0021,device_placed,,T(1-2),T(1-2),to_test,,,
+1051.3166,D0021,transfer_complete,C21,T(1-2),,to_test,placing,,
+1051.3166,D0021,arm_state,T(1-2),,,to_test,idle,,
+1051.3166,D0021,testing_start,T(1-2),,,testing,,,
+1051.3166,D0021,testing_duration_sampled,,,T(1-2),testing,,14.0263,
+1063.8912,D0022,arrival,,Idle Rack,,arrived,,,
+1063.8912,D0022,device_state,Idle Rack,,,waiting_for_charger,,,
+1063.8912,D0022,resource_reserved,,C22,C22,waiting_for_charger,,,stage=charger
+1063.8912,D0022,device_state,Idle Rack,,,to_charger,,,
+1063.8912,D0022,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1063.8912,D0022,transfer_accepted,Idle Rack,C22,,to_charger,task_accepted,,
+1063.8912,D0022,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1063.8912,D0022,arm_movement_start,T(1-2),Idle Rack,,to_charger,moving_to_source,2.6847,manhattan_distance=11;loaded=false
+1065.343,D0021,testing_complete,T(1-2),,,tested,,,
+1065.343,D0021,resource_wait_start,T(1-2),Done Rack,,tested,,,waiting_for=arm
+1066.5759,D0022,arm_movement_complete,T(1-2),Idle Rack,,to_charger,moving_to_source,2.6847,manhattan_distance=11;loaded=false
+1066.5759,D0022,arm_state,Idle Rack,,,to_charger,picking,,
+1066.5759,D0022,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1066.5759,D0022,arm_state,Arm,,,to_charger,moving_to_destination,,
+1066.5759,D0022,arm_movement_start,Idle Rack,C22,,to_charger,moving_to_destination,1.9027,manhattan_distance=8;loaded=true
+1068.4786,D0022,arm_movement_complete,Idle Rack,C22,,to_charger,moving_to_destination,1.9027,manhattan_distance=8;loaded=true
+1068.4786,D0022,arm_state,Arm,,,to_charger,placing,,
+1068.4786,D0022,device_placed,,C22,C22,to_charger,,,
+1068.4786,D0022,transfer_complete,Idle Rack,C22,,to_charger,placing,,
+1068.4786,D0022,arm_state,C22,,,to_charger,idle,,
+1068.4786,D0022,charging_start,C22,,,charging,,,
+1068.4786,D0022,charging_duration_sampled,,,C22,charging,,150.3686,
+1068.4786,D0021,resource_wait_end,T(1-2),Done Rack,,tested,,3.1357,waited_for=arm
+1068.4786,D0021,arm_state,T(1-2),,,tested,task_accepted,,
+1068.4786,D0021,transfer_accepted,T(1-2),Done Rack,,tested,task_accepted,,
+1068.4786,D0021,arm_state,T(1-2),,,tested,moving_to_source,,
+1068.4786,D0021,arm_movement_start,C22,T(1-2),,tested,moving_to_source,2.3069,manhattan_distance=9;loaded=false
+1070.7856,D0021,arm_movement_complete,C22,T(1-2),,tested,moving_to_source,2.3069,manhattan_distance=9;loaded=false
+1070.7856,D0021,arm_state,T(1-2),,,tested,picking,,
+1070.7856,D0021,resource_released,,,T(1-2),tested,,,
+1070.7856,D0021,device_picked,T(1-2),Arm,T(1-2),tested,picking,,
+1070.7856,D0021,arm_state,Arm,,,tested,moving_to_destination,,
+1070.7856,D0021,arm_movement_start,T(1-2),Done Rack,,tested,moving_to_destination,1.8067,manhattan_distance=7;loaded=true
+1072.5922,D0021,arm_movement_complete,T(1-2),Done Rack,,tested,moving_to_destination,1.8067,manhattan_distance=7;loaded=true
+1072.5922,D0021,arm_state,Arm,,,tested,placing,,
+1072.5922,D0021,device_placed,,Done Rack,,tested,,,
+1072.5922,D0021,transfer_complete,T(1-2),Done Rack,,tested,placing,,
+1072.5922,D0021,arm_state,Done Rack,,,tested,idle,,
+1072.5922,D0021,device_completed,Done Rack,,,completed,,,
+1087.8695,D0023,arrival,,Idle Rack,,arrived,,,
+1087.8695,D0023,device_state,Idle Rack,,,waiting_for_charger,,,
+1087.8695,D0023,resource_reserved,,C23,C23,waiting_for_charger,,,stage=charger
+1087.8695,D0023,device_state,Idle Rack,,,to_charger,,,
+1087.8695,D0023,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1087.8695,D0023,transfer_accepted,Idle Rack,C23,,to_charger,task_accepted,,
+1087.8695,D0023,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1087.8695,D0023,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6413,manhattan_distance=14;loaded=false
+1089.6632,D0024,arrival,,Idle Rack,,arrived,,,
+1089.6632,D0024,device_state,Idle Rack,,,waiting_for_charger,,,
+1089.6632,D0024,resource_reserved,,C24,C24,waiting_for_charger,,,stage=charger
+1089.6632,D0024,device_state,Idle Rack,,,to_charger,,,
+1089.6632,D0024,resource_wait_start,Idle Rack,C24,,to_charger,,,waiting_for=arm
+1091.5109,D0023,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6413,manhattan_distance=14;loaded=false
+1091.5109,D0023,arm_state,Idle Rack,,,to_charger,picking,,
+1091.5109,D0023,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1091.5109,D0023,arm_state,Arm,,,to_charger,moving_to_destination,,
+1091.5109,D0023,arm_movement_start,Idle Rack,C23,,to_charger,moving_to_destination,2.2798,manhattan_distance=9;loaded=true
+1093.7907,D0023,arm_movement_complete,Idle Rack,C23,,to_charger,moving_to_destination,2.2798,manhattan_distance=9;loaded=true
+1093.7907,D0023,arm_state,Arm,,,to_charger,placing,,
+1093.7907,D0023,device_placed,,C23,C23,to_charger,,,
+1093.7907,D0023,transfer_complete,Idle Rack,C23,,to_charger,placing,,
+1093.7907,D0023,arm_state,C23,,,to_charger,idle,,
+1093.7907,D0023,charging_start,C23,,,charging,,,
+1093.7907,D0023,charging_duration_sampled,,,C23,charging,,13.4032,
+1093.7907,D0024,resource_wait_end,Idle Rack,C24,,to_charger,,4.1275,waited_for=arm
+1093.7907,D0024,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1093.7907,D0024,transfer_accepted,Idle Rack,C24,,to_charger,task_accepted,,
+1093.7907,D0024,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1093.7907,D0024,arm_movement_start,C23,Idle Rack,,to_charger,moving_to_source,2.2283,manhattan_distance=9;loaded=false
+1096.019,D0024,arm_movement_complete,C23,Idle Rack,,to_charger,moving_to_source,2.2283,manhattan_distance=9;loaded=false
+1096.019,D0024,arm_state,Idle Rack,,,to_charger,picking,,
+1096.019,D0024,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1096.019,D0024,arm_state,Arm,,,to_charger,moving_to_destination,,
+1096.019,D0024,arm_movement_start,Idle Rack,C24,,to_charger,moving_to_destination,2.538,manhattan_distance=10;loaded=true
+1098.557,D0024,arm_movement_complete,Idle Rack,C24,,to_charger,moving_to_destination,2.538,manhattan_distance=10;loaded=true
+1098.557,D0024,arm_state,Arm,,,to_charger,placing,,
+1098.557,D0024,device_placed,,C24,C24,to_charger,,,
+1098.557,D0024,transfer_complete,Idle Rack,C24,,to_charger,placing,,
+1098.557,D0024,arm_state,C24,,,to_charger,idle,,
+1098.557,D0024,charging_start,C24,,,charging,,,
+1098.557,D0024,charging_duration_sampled,,,C24,charging,,4.031,
+1102.588,D0024,charging_complete,C24,,,charged,,,
+1102.588,D0024,device_state,C24,,,waiting_for_test,,,
+1102.588,D0024,resource_reserved,,T(1-1),T(1-1),waiting_for_test,,,stage=test
+1102.588,D0024,device_state,C24,,,to_test,,,
+1102.588,D0024,arm_state,C24,,,to_test,task_accepted,,
+1102.588,D0024,transfer_accepted,C24,T(1-1),,to_test,task_accepted,,
+1102.588,D0024,arm_state,C24,,,to_test,moving_to_source,,
+1102.588,D0024,arm_movement_start,C24,C24,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1102.588,D0024,arm_movement_complete,C24,C24,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1102.588,D0024,arm_state,C24,,,to_test,picking,,
+1102.588,D0024,resource_released,,,C24,to_test,,,
+1102.588,D0024,device_picked,C24,Arm,C24,to_test,picking,,
+1102.588,D0024,arm_state,Arm,,,to_test,moving_to_destination,,
+1102.588,D0024,arm_movement_start,C24,T(1-1),,to_test,moving_to_destination,1.4628,manhattan_distance=6;loaded=true
+1104.0508,D0024,arm_movement_complete,C24,T(1-1),,to_test,moving_to_destination,1.4628,manhattan_distance=6;loaded=true
+1104.0508,D0024,arm_state,Arm,,,to_test,placing,,
+1104.0508,D0024,device_placed,,T(1-1),T(1-1),to_test,,,
+1104.0508,D0024,transfer_complete,C24,T(1-1),,to_test,placing,,
+1104.0508,D0024,arm_state,T(1-1),,,to_test,idle,,
+1104.0508,D0024,testing_start,T(1-1),,,testing,,,
+1104.0508,D0024,testing_duration_sampled,,,T(1-1),testing,,38.5225,
+1107.1939,D0023,charging_complete,C23,,,charged,,,
+1107.1939,D0023,device_state,C23,,,waiting_for_test,,,
+1107.1939,D0023,resource_reserved,,T(1-3),T(1-3),waiting_for_test,,,stage=test
+1107.1939,D0023,device_state,C23,,,to_test,,,
+1107.1939,D0023,arm_state,C23,,,to_test,task_accepted,,
+1107.1939,D0023,transfer_accepted,C23,T(1-3),,to_test,task_accepted,,
+1107.1939,D0023,arm_state,C23,,,to_test,moving_to_source,,
+1107.1939,D0023,arm_movement_start,T(1-1),C23,,to_test,moving_to_source,1.7559,manhattan_distance=7;loaded=false
+1108.9498,D0023,arm_movement_complete,T(1-1),C23,,to_test,moving_to_source,1.7559,manhattan_distance=7;loaded=false
+1108.9498,D0023,arm_state,C23,,,to_test,picking,,
+1108.9498,D0023,resource_released,,,C23,to_test,,,
+1108.9498,D0023,device_picked,C23,Arm,C23,to_test,picking,,
+1108.9498,D0023,arm_state,Arm,,,to_test,moving_to_destination,,
+1108.9498,D0023,arm_movement_start,C23,T(1-3),,to_test,moving_to_destination,2.2727,manhattan_distance=9;loaded=true
+1111.2225,D0023,arm_movement_complete,C23,T(1-3),,to_test,moving_to_destination,2.2727,manhattan_distance=9;loaded=true
+1111.2225,D0023,arm_state,Arm,,,to_test,placing,,
+1111.2225,D0023,device_placed,,T(1-3),T(1-3),to_test,,,
+1111.2225,D0023,transfer_complete,C23,T(1-3),,to_test,placing,,
+1111.2225,D0023,arm_state,T(1-3),,,to_test,idle,,
+1111.2225,D0023,testing_start,T(1-3),,,testing,,,
+1111.2225,D0023,testing_duration_sampled,,,T(1-3),testing,,3.897,
+1115.1195,D0023,testing_complete,T(1-3),,,tested,,,
+1115.1195,D0023,arm_state,T(1-3),,,tested,task_accepted,,
+1115.1195,D0023,transfer_accepted,T(1-3),Done Rack,,tested,task_accepted,,
+1115.1195,D0023,arm_state,T(1-3),,,tested,moving_to_source,,
+1115.1195,D0023,arm_movement_start,T(1-3),T(1-3),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1115.1195,D0023,arm_movement_complete,T(1-3),T(1-3),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1115.1195,D0023,arm_state,T(1-3),,,tested,picking,,
+1115.1195,D0023,resource_released,,,T(1-3),tested,,,
+1115.1195,D0023,device_picked,T(1-3),Arm,T(1-3),tested,picking,,
+1115.1195,D0023,arm_state,Arm,,,tested,moving_to_destination,,
+1115.1195,D0023,arm_movement_start,T(1-3),Done Rack,,tested,moving_to_destination,1.51,manhattan_distance=6;loaded=true
+1116.6295,D0023,arm_movement_complete,T(1-3),Done Rack,,tested,moving_to_destination,1.51,manhattan_distance=6;loaded=true
+1116.6295,D0023,arm_state,Arm,,,tested,placing,,
+1116.6295,D0023,device_placed,,Done Rack,,tested,,,
+1116.6295,D0023,transfer_complete,T(1-3),Done Rack,,tested,placing,,
+1116.6295,D0023,arm_state,Done Rack,,,tested,idle,,
+1116.6295,D0023,device_completed,Done Rack,,,completed,,,
+1140.1864,D0025,arrival,,Idle Rack,,arrived,,,
+1140.1864,D0025,device_state,Idle Rack,,,waiting_for_charger,,,
+1140.1864,D0025,resource_reserved,,C1,C1,waiting_for_charger,,,stage=charger
+1140.1864,D0025,device_state,Idle Rack,,,to_charger,,,
+1140.1864,D0025,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1140.1864,D0025,transfer_accepted,Idle Rack,C1,,to_charger,task_accepted,,
+1140.1864,D0025,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1140.1864,D0025,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.4577,manhattan_distance=14;loaded=false
+1142.5733,D0024,testing_complete,T(1-1),,,tested,,,
+1142.5733,D0024,resource_wait_start,T(1-1),Done Rack,,tested,,,waiting_for=arm
+1143.644,D0025,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.4577,manhattan_distance=14;loaded=false
+1143.644,D0025,arm_state,Idle Rack,,,to_charger,picking,,
+1143.644,D0025,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1143.644,D0025,arm_state,Arm,,,to_charger,moving_to_destination,,
+1143.644,D0025,arm_movement_start,Idle Rack,C1,,to_charger,moving_to_destination,0.5181,manhattan_distance=2;loaded=true
+1144.1622,D0025,arm_movement_complete,Idle Rack,C1,,to_charger,moving_to_destination,0.5181,manhattan_distance=2;loaded=true
+1144.1622,D0025,arm_state,Arm,,,to_charger,placing,,
+1144.1622,D0025,device_placed,,C1,C1,to_charger,,,
+1144.1622,D0025,transfer_complete,Idle Rack,C1,,to_charger,placing,,
+1144.1622,D0025,arm_state,C1,,,to_charger,idle,,
+1144.1622,D0025,charging_start,C1,,,charging,,,
+1144.1622,D0025,charging_duration_sampled,,,C1,charging,,25.3538,
+1144.1622,D0024,resource_wait_end,T(1-1),Done Rack,,tested,,1.5889,waited_for=arm
+1144.1622,D0024,arm_state,T(1-1),,,tested,task_accepted,,
+1144.1622,D0024,transfer_accepted,T(1-1),Done Rack,,tested,task_accepted,,
+1144.1622,D0024,arm_state,T(1-1),,,tested,moving_to_source,,
+1144.1622,D0024,arm_movement_start,C1,T(1-1),,tested,moving_to_source,2.0457,manhattan_distance=8;loaded=false
+1146.2078,D0024,arm_movement_complete,C1,T(1-1),,tested,moving_to_source,2.0457,manhattan_distance=8;loaded=false
+1146.2078,D0024,arm_state,T(1-1),,,tested,picking,,
+1146.2078,D0024,resource_released,,,T(1-1),tested,,,
+1146.2078,D0024,device_picked,T(1-1),Arm,T(1-1),tested,picking,,
+1146.2078,D0024,arm_state,Arm,,,tested,moving_to_destination,,
+1146.2078,D0024,arm_movement_start,T(1-1),Done Rack,,tested,moving_to_destination,1.9252,manhattan_distance=8;loaded=true
+1148.133,D0024,arm_movement_complete,T(1-1),Done Rack,,tested,moving_to_destination,1.9252,manhattan_distance=8;loaded=true
+1148.133,D0024,arm_state,Arm,,,tested,placing,,
+1148.133,D0024,device_placed,,Done Rack,,tested,,,
+1148.133,D0024,transfer_complete,T(1-1),Done Rack,,tested,placing,,
+1148.133,D0024,arm_state,Done Rack,,,tested,idle,,
+1148.133,D0024,device_completed,Done Rack,,,completed,,,
+1169.516,D0025,charging_complete,C1,,,charged,,,
+1169.516,D0025,device_state,C1,,,waiting_for_test,,,
+1169.516,D0025,resource_reserved,,T(1-4),T(1-4),waiting_for_test,,,stage=test
+1169.516,D0025,device_state,C1,,,to_test,,,
+1169.516,D0025,arm_state,C1,,,to_test,task_accepted,,
+1169.516,D0025,transfer_accepted,C1,T(1-4),,to_test,task_accepted,,
+1169.516,D0025,arm_state,C1,,,to_test,moving_to_source,,
+1169.516,D0025,arm_movement_start,Done Rack,C1,,to_test,moving_to_source,3.9911,manhattan_distance=16;loaded=false
+1173.507,D0025,arm_movement_complete,Done Rack,C1,,to_test,moving_to_source,3.9911,manhattan_distance=16;loaded=false
+1173.507,D0025,arm_state,C1,,,to_test,picking,,
+1173.507,D0025,resource_released,,,C1,to_test,,,
+1173.507,D0025,device_picked,C1,Arm,C1,to_test,picking,,
+1173.507,D0025,arm_state,Arm,,,to_test,moving_to_destination,,
+1173.507,D0025,arm_movement_start,C1,T(1-4),,to_test,moving_to_destination,2.8299,manhattan_distance=11;loaded=true
+1176.3369,D0025,arm_movement_complete,C1,T(1-4),,to_test,moving_to_destination,2.8299,manhattan_distance=11;loaded=true
+1176.3369,D0025,arm_state,Arm,,,to_test,placing,,
+1176.3369,D0025,device_placed,,T(1-4),T(1-4),to_test,,,
+1176.3369,D0025,transfer_complete,C1,T(1-4),,to_test,placing,,
+1176.3369,D0025,arm_state,T(1-4),,,to_test,idle,,
+1176.3369,D0025,testing_start,T(1-4),,,testing,,,
+1176.3369,D0025,testing_duration_sampled,,,T(1-4),testing,,16.4175,
+1192.7544,D0025,testing_complete,T(1-4),,,tested,,,
+1192.7544,D0025,arm_state,T(1-4),,,tested,task_accepted,,
+1192.7544,D0025,transfer_accepted,T(1-4),Done Rack,,tested,task_accepted,,
+1192.7544,D0025,arm_state,T(1-4),,,tested,moving_to_source,,
+1192.7544,D0025,arm_movement_start,T(1-4),T(1-4),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1192.7544,D0025,arm_movement_complete,T(1-4),T(1-4),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1192.7544,D0025,arm_state,T(1-4),,,tested,picking,,
+1192.7544,D0025,resource_released,,,T(1-4),tested,,,
+1192.7544,D0025,device_picked,T(1-4),Arm,T(1-4),tested,picking,,
+1192.7544,D0025,arm_state,Arm,,,tested,moving_to_destination,,
+1192.7544,D0025,arm_movement_start,T(1-4),Done Rack,,tested,moving_to_destination,1.2375,manhattan_distance=5;loaded=true
+1193.9919,D0025,arm_movement_complete,T(1-4),Done Rack,,tested,moving_to_destination,1.2375,manhattan_distance=5;loaded=true
+1193.9919,D0025,arm_state,Arm,,,tested,placing,,
+1193.9919,D0025,device_placed,,Done Rack,,tested,,,
+1193.9919,D0025,transfer_complete,T(1-4),Done Rack,,tested,placing,,
+1193.9919,D0025,arm_state,Done Rack,,,tested,idle,,
+1193.9919,D0025,device_completed,Done Rack,,,completed,,,
+1213.9564,D0026,arrival,,Idle Rack,,arrived,,,
+1213.9564,D0026,device_state,Idle Rack,,,waiting_for_charger,,,
+1213.9564,D0026,resource_reserved,,C2,C2,waiting_for_charger,,,stage=charger
+1213.9564,D0026,device_state,Idle Rack,,,to_charger,,,
+1213.9564,D0026,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1213.9564,D0026,transfer_accepted,Idle Rack,C2,,to_charger,task_accepted,,
+1213.9564,D0026,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1213.9564,D0026,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.625,manhattan_distance=14;loaded=false
+1217.5813,D0026,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.625,manhattan_distance=14;loaded=false
+1217.5813,D0026,arm_state,Idle Rack,,,to_charger,picking,,
+1217.5813,D0026,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1217.5813,D0026,arm_state,Arm,,,to_charger,moving_to_destination,,
+1217.5813,D0026,arm_movement_start,Idle Rack,C2,,to_charger,moving_to_destination,0.7253,manhattan_distance=3;loaded=true
+1218.3067,D0026,arm_movement_complete,Idle Rack,C2,,to_charger,moving_to_destination,0.7253,manhattan_distance=3;loaded=true
+1218.3067,D0026,arm_state,Arm,,,to_charger,placing,,
+1218.3067,D0026,device_placed,,C2,C2,to_charger,,,
+1218.3067,D0026,transfer_complete,Idle Rack,C2,,to_charger,placing,,
+1218.3067,D0026,arm_state,C2,,,to_charger,idle,,
+1218.3067,D0026,charging_start,C2,,,charging,,,
+1218.3067,D0026,charging_duration_sampled,,,C2,charging,,12.9755,
+1218.8472,D0022,charging_complete,C22,,,charged,,,
+1218.8472,D0022,device_state,C22,,,waiting_for_test,,,
+1218.8472,D0022,resource_reserved,,T(1-5),T(1-5),waiting_for_test,,,stage=test
+1218.8472,D0022,device_state,C22,,,to_test,,,
+1218.8472,D0022,arm_state,C22,,,to_test,task_accepted,,
+1218.8472,D0022,transfer_accepted,C22,T(1-5),,to_test,task_accepted,,
+1218.8472,D0022,arm_state,C22,,,to_test,moving_to_source,,
+1218.8472,D0022,arm_movement_start,C2,C22,,to_test,moving_to_source,1.2555,manhattan_distance=5;loaded=false
+1220.1027,D0022,arm_movement_complete,C2,C22,,to_test,moving_to_source,1.2555,manhattan_distance=5;loaded=false
+1220.1027,D0022,arm_state,C22,,,to_test,picking,,
+1220.1027,D0022,resource_released,,,C22,to_test,,,
+1220.1027,D0022,device_picked,C22,Arm,C22,to_test,picking,,
+1220.1027,D0022,arm_state,Arm,,,to_test,moving_to_destination,,
+1220.1027,D0022,arm_movement_start,C22,T(1-5),,to_test,moving_to_destination,2.9043,manhattan_distance=12;loaded=true
+1223.007,D0022,arm_movement_complete,C22,T(1-5),,to_test,moving_to_destination,2.9043,manhattan_distance=12;loaded=true
+1223.007,D0022,arm_state,Arm,,,to_test,placing,,
+1223.007,D0022,device_placed,,T(1-5),T(1-5),to_test,,,
+1223.007,D0022,transfer_complete,C22,T(1-5),,to_test,placing,,
+1223.007,D0022,arm_state,T(1-5),,,to_test,idle,,
+1223.007,D0022,testing_start,T(1-5),,,testing,,,
+1223.007,D0022,testing_duration_sampled,,,T(1-5),testing,,28.1928,
+1231.2821,D0026,charging_complete,C2,,,charged,,,
+1231.2821,D0026,device_state,C2,,,waiting_for_test,,,
+1231.2821,D0026,resource_reserved,,T(2-2),T(2-2),waiting_for_test,,,stage=test
+1231.2821,D0026,device_state,C2,,,to_test,,,
+1231.2821,D0026,arm_state,C2,,,to_test,task_accepted,,
+1231.2821,D0026,transfer_accepted,C2,T(2-2),,to_test,task_accepted,,
+1231.2821,D0026,arm_state,C2,,,to_test,moving_to_source,,
+1231.2821,D0026,arm_movement_start,T(1-5),C2,,to_test,moving_to_source,2.8031,manhattan_distance=11;loaded=false
+1234.0852,D0026,arm_movement_complete,T(1-5),C2,,to_test,moving_to_source,2.8031,manhattan_distance=11;loaded=false
+1234.0852,D0026,arm_state,C2,,,to_test,picking,,
+1234.0852,D0026,resource_released,,,C2,to_test,,,
+1234.0852,D0026,device_picked,C2,Arm,C2,to_test,picking,,
+1234.0852,D0026,arm_state,Arm,,,to_test,moving_to_destination,,
+1234.0852,D0026,arm_movement_start,C2,T(2-2),,to_test,moving_to_destination,2.1463,manhattan_distance=9;loaded=true
+1236.2315,D0026,arm_movement_complete,C2,T(2-2),,to_test,moving_to_destination,2.1463,manhattan_distance=9;loaded=true
+1236.2315,D0026,arm_state,Arm,,,to_test,placing,,
+1236.2315,D0026,device_placed,,T(2-2),T(2-2),to_test,,,
+1236.2315,D0026,transfer_complete,C2,T(2-2),,to_test,placing,,
+1236.2315,D0026,arm_state,T(2-2),,,to_test,idle,,
+1236.2315,D0026,testing_start,T(2-2),,,testing,,,
+1236.2315,D0026,testing_duration_sampled,,,T(2-2),testing,,8.9263,
+1245.1578,D0026,testing_complete,T(2-2),,,tested,,,
+1245.1578,D0026,arm_state,T(2-2),,,tested,task_accepted,,
+1245.1578,D0026,transfer_accepted,T(2-2),Done Rack,,tested,task_accepted,,
+1245.1578,D0026,arm_state,T(2-2),,,tested,moving_to_source,,
+1245.1578,D0026,arm_movement_start,T(2-2),T(2-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1245.1578,D0026,arm_movement_complete,T(2-2),T(2-2),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1245.1578,D0026,arm_state,T(2-2),,,tested,picking,,
+1245.1578,D0026,resource_released,,,T(2-2),tested,,,
+1245.1578,D0026,device_picked,T(2-2),Arm,T(2-2),tested,picking,,
+1245.1578,D0026,arm_state,Arm,,,tested,moving_to_destination,,
+1245.1578,D0026,arm_movement_start,T(2-2),Done Rack,,tested,moving_to_destination,2.0544,manhattan_distance=8;loaded=true
+1247.2123,D0026,arm_movement_complete,T(2-2),Done Rack,,tested,moving_to_destination,2.0544,manhattan_distance=8;loaded=true
+1247.2123,D0026,arm_state,Arm,,,tested,placing,,
+1247.2123,D0026,device_placed,,Done Rack,,tested,,,
+1247.2123,D0026,transfer_complete,T(2-2),Done Rack,,tested,placing,,
+1247.2123,D0026,arm_state,Done Rack,,,tested,idle,,
+1247.2123,D0026,device_completed,Done Rack,,,completed,,,
+1251.1998,D0022,testing_complete,T(1-5),,,tested,,,
+1251.1998,D0022,arm_state,T(1-5),,,tested,task_accepted,,
+1251.1998,D0022,transfer_accepted,T(1-5),Done Rack,,tested,task_accepted,,
+1251.1998,D0022,arm_state,T(1-5),,,tested,moving_to_source,,
+1251.1998,D0022,arm_movement_start,Done Rack,T(1-5),,tested,moving_to_source,0.9726,manhattan_distance=4;loaded=false
+1252.1724,D0022,arm_movement_complete,Done Rack,T(1-5),,tested,moving_to_source,0.9726,manhattan_distance=4;loaded=false
+1252.1724,D0022,arm_state,T(1-5),,,tested,picking,,
+1252.1724,D0022,resource_released,,,T(1-5),tested,,,
+1252.1724,D0022,device_picked,T(1-5),Arm,T(1-5),tested,picking,,
+1252.1724,D0022,arm_state,Arm,,,tested,moving_to_destination,,
+1252.1724,D0022,arm_movement_start,T(1-5),Done Rack,,tested,moving_to_destination,0.9732,manhattan_distance=4;loaded=true
+1253.1456,D0022,arm_movement_complete,T(1-5),Done Rack,,tested,moving_to_destination,0.9732,manhattan_distance=4;loaded=true
+1253.1456,D0022,arm_state,Arm,,,tested,placing,,
+1253.1456,D0022,device_placed,,Done Rack,,tested,,,
+1253.1456,D0022,transfer_complete,T(1-5),Done Rack,,tested,placing,,
+1253.1456,D0022,arm_state,Done Rack,,,tested,idle,,
+1253.1456,D0022,device_completed,Done Rack,,,completed,,,
+1315.3156,D0027,arrival,,Idle Rack,,arrived,,,
+1315.3156,D0027,device_state,Idle Rack,,,waiting_for_charger,,,
+1315.3156,D0027,resource_reserved,,C4,C4,waiting_for_charger,,,stage=charger
+1315.3156,D0027,device_state,Idle Rack,,,to_charger,,,
+1315.3156,D0027,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1315.3156,D0027,transfer_accepted,Idle Rack,C4,,to_charger,task_accepted,,
+1315.3156,D0027,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1315.3156,D0027,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6194,manhattan_distance=14;loaded=false
+1318.935,D0027,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.6194,manhattan_distance=14;loaded=false
+1318.935,D0027,arm_state,Idle Rack,,,to_charger,picking,,
+1318.935,D0027,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1318.935,D0027,arm_state,Arm,,,to_charger,moving_to_destination,,
+1318.935,D0027,arm_movement_start,Idle Rack,C4,,to_charger,moving_to_destination,1.2438,manhattan_distance=5;loaded=true
+1320.1788,D0027,arm_movement_complete,Idle Rack,C4,,to_charger,moving_to_destination,1.2438,manhattan_distance=5;loaded=true
+1320.1788,D0027,arm_state,Arm,,,to_charger,placing,,
+1320.1788,D0027,device_placed,,C4,C4,to_charger,,,
+1320.1788,D0027,transfer_complete,Idle Rack,C4,,to_charger,placing,,
+1320.1788,D0027,arm_state,C4,,,to_charger,idle,,
+1320.1788,D0027,charging_start,C4,,,charging,,,
+1320.1788,D0027,charging_duration_sampled,,,C4,charging,,1.4947,
+1321.6735,D0027,charging_complete,C4,,,charged,,,
+1321.6735,D0027,device_state,C4,,,waiting_for_test,,,
+1321.6735,D0027,resource_reserved,,T(2-1),T(2-1),waiting_for_test,,,stage=test
+1321.6735,D0027,device_state,C4,,,to_test,,,
+1321.6735,D0027,arm_state,C4,,,to_test,task_accepted,,
+1321.6735,D0027,transfer_accepted,C4,T(2-1),,to_test,task_accepted,,
+1321.6735,D0027,arm_state,C4,,,to_test,moving_to_source,,
+1321.6735,D0027,arm_movement_start,C4,C4,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1321.6735,D0027,arm_movement_complete,C4,C4,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1321.6735,D0027,arm_state,C4,,,to_test,picking,,
+1321.6735,D0027,resource_released,,,C4,to_test,,,
+1321.6735,D0027,device_picked,C4,Arm,C4,to_test,picking,,
+1321.6735,D0027,arm_state,Arm,,,to_test,moving_to_destination,,
+1321.6735,D0027,arm_movement_start,C4,T(2-1),,to_test,moving_to_destination,1.4404,manhattan_distance=6;loaded=true
+1323.1139,D0027,arm_movement_complete,C4,T(2-1),,to_test,moving_to_destination,1.4404,manhattan_distance=6;loaded=true
+1323.1139,D0027,arm_state,Arm,,,to_test,placing,,
+1323.1139,D0027,device_placed,,T(2-1),T(2-1),to_test,,,
+1323.1139,D0027,transfer_complete,C4,T(2-1),,to_test,placing,,
+1323.1139,D0027,arm_state,T(2-1),,,to_test,idle,,
+1323.1139,D0027,testing_start,T(2-1),,,testing,,,
+1323.1139,D0027,testing_duration_sampled,,,T(2-1),testing,,30.2828,
+1353.3968,D0027,testing_complete,T(2-1),,,tested,,,
+1353.3968,D0027,arm_state,T(2-1),,,tested,task_accepted,,
+1353.3968,D0027,transfer_accepted,T(2-1),Done Rack,,tested,task_accepted,,
+1353.3968,D0027,arm_state,T(2-1),,,tested,moving_to_source,,
+1353.3968,D0027,arm_movement_start,T(2-1),T(2-1),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1353.3968,D0027,arm_movement_complete,T(2-1),T(2-1),,tested,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1353.3968,D0027,arm_state,T(2-1),,,tested,picking,,
+1353.3968,D0027,resource_released,,,T(2-1),tested,,,
+1353.3968,D0027,device_picked,T(2-1),Arm,T(2-1),tested,picking,,
+1353.3968,D0027,arm_state,Arm,,,tested,moving_to_destination,,
+1353.3968,D0027,arm_movement_start,T(2-1),Done Rack,,tested,moving_to_destination,2.2161,manhattan_distance=9;loaded=true
+1355.6128,D0027,arm_movement_complete,T(2-1),Done Rack,,tested,moving_to_destination,2.2161,manhattan_distance=9;loaded=true
+1355.6128,D0027,arm_state,Arm,,,tested,placing,,
+1355.6128,D0027,device_placed,,Done Rack,,tested,,,
+1355.6128,D0027,transfer_complete,T(2-1),Done Rack,,tested,placing,,
+1355.6128,D0027,arm_state,Done Rack,,,tested,idle,,
+1355.6128,D0027,device_completed,Done Rack,,,completed,,,
+1365.7916,D0028,arrival,,Idle Rack,,arrived,,,
+1365.7916,D0028,device_state,Idle Rack,,,waiting_for_charger,,,
+1365.7916,D0028,resource_reserved,,C3,C3,waiting_for_charger,,,stage=charger
+1365.7916,D0028,device_state,Idle Rack,,,to_charger,,,
+1365.7916,D0028,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1365.7916,D0028,transfer_accepted,Idle Rack,C3,,to_charger,task_accepted,,
+1365.7916,D0028,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1365.7916,D0028,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.5132,manhattan_distance=14;loaded=false
+1369.3048,D0028,arm_movement_complete,Done Rack,Idle Rack,,to_charger,moving_to_source,3.5132,manhattan_distance=14;loaded=false
+1369.3048,D0028,arm_state,Idle Rack,,,to_charger,picking,,
+1369.3048,D0028,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1369.3048,D0028,arm_state,Arm,,,to_charger,moving_to_destination,,
+1369.3048,D0028,arm_movement_start,Idle Rack,C3,,to_charger,moving_to_destination,1.0265,manhattan_distance=4;loaded=true
+1370.3313,D0028,arm_movement_complete,Idle Rack,C3,,to_charger,moving_to_destination,1.0265,manhattan_distance=4;loaded=true
+1370.3313,D0028,arm_state,Arm,,,to_charger,placing,,
+1370.3313,D0028,device_placed,,C3,C3,to_charger,,,
+1370.3313,D0028,transfer_complete,Idle Rack,C3,,to_charger,placing,,
+1370.3313,D0028,arm_state,C3,,,to_charger,idle,,
+1370.3313,D0028,charging_start,C3,,,charging,,,
+1370.3313,D0028,charging_duration_sampled,,,C3,charging,,28.1866,
+1383.7079,D0029,arrival,,Idle Rack,,arrived,,,
+1383.7079,D0029,device_state,Idle Rack,,,waiting_for_charger,,,
+1383.7079,D0029,resource_reserved,,C5,C5,waiting_for_charger,,,stage=charger
+1383.7079,D0029,device_state,Idle Rack,,,to_charger,,,
+1383.7079,D0029,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1383.7079,D0029,transfer_accepted,Idle Rack,C5,,to_charger,task_accepted,,
+1383.7079,D0029,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1383.7079,D0029,arm_movement_start,C3,Idle Rack,,to_charger,moving_to_source,1.0249,manhattan_distance=4;loaded=false
+1384.7328,D0029,arm_movement_complete,C3,Idle Rack,,to_charger,moving_to_source,1.0249,manhattan_distance=4;loaded=false
+1384.7328,D0029,arm_state,Idle Rack,,,to_charger,picking,,
+1384.7328,D0029,device_picked,Idle Rack,Arm,,to_charger,picking,,
+1384.7328,D0029,arm_state,Arm,,,to_charger,moving_to_destination,,
+1384.7328,D0029,arm_movement_start,Idle Rack,C5,,to_charger,moving_to_destination,1.5293,manhattan_distance=6;loaded=true
+1386.2621,D0029,arm_movement_complete,Idle Rack,C5,,to_charger,moving_to_destination,1.5293,manhattan_distance=6;loaded=true
+1386.2621,D0029,arm_state,Arm,,,to_charger,placing,,
+1386.2621,D0029,device_placed,,C5,C5,to_charger,,,
+1386.2621,D0029,transfer_complete,Idle Rack,C5,,to_charger,placing,,
+1386.2621,D0029,arm_state,C5,,,to_charger,idle,,
+1386.2621,D0029,charging_start,C5,,,charging,,,
+1386.2621,D0029,charging_duration_sampled,,,C5,charging,,8.174,
+1394.4361,D0029,charging_complete,C5,,,charged,,,
+1394.4361,D0029,device_state,C5,,,waiting_for_test,,,
+1394.4361,D0029,resource_reserved,,T(2-4),T(2-4),waiting_for_test,,,stage=test
+1394.4361,D0029,device_state,C5,,,to_test,,,
+1394.4361,D0029,arm_state,C5,,,to_test,task_accepted,,
+1394.4361,D0029,transfer_accepted,C5,T(2-4),,to_test,task_accepted,,
+1394.4361,D0029,arm_state,C5,,,to_test,moving_to_source,,
+1394.4361,D0029,arm_movement_start,C5,C5,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1394.4361,D0029,arm_movement_complete,C5,C5,,to_test,moving_to_source,0.0,manhattan_distance=0;loaded=false
+1394.4361,D0029,arm_state,C5,,,to_test,picking,,
+1394.4361,D0029,resource_released,,,C5,to_test,,,
+1394.4361,D0029,device_picked,C5,Arm,C5,to_test,picking,,
+1394.4361,D0029,arm_state,Arm,,,to_test,moving_to_destination,,
+1394.4361,D0029,arm_movement_start,C5,T(2-4),,to_test,moving_to_destination,1.9282,manhattan_distance=8;loaded=true
+1396.3644,D0029,arm_movement_complete,C5,T(2-4),,to_test,moving_to_destination,1.9282,manhattan_distance=8;loaded=true
+1396.3644,D0029,arm_state,Arm,,,to_test,placing,,
+1396.3644,D0029,device_placed,,T(2-4),T(2-4),to_test,,,
+1396.3644,D0029,transfer_complete,C5,T(2-4),,to_test,placing,,
+1396.3644,D0029,arm_state,T(2-4),,,to_test,idle,,
+1396.3644,D0029,testing_start,T(2-4),,,testing,,,
+1396.3644,D0029,testing_duration_sampled,,,T(2-4),testing,,14.6732,
+1398.5179,D0028,charging_complete,C3,,,charged,,,
+1398.5179,D0028,device_state,C3,,,waiting_for_test,,,
+1398.5179,D0028,resource_reserved,,T(2-5),T(2-5),waiting_for_test,,,stage=test
+1398.5179,D0028,device_state,C3,,,to_test,,,
+1398.5179,D0028,arm_state,C3,,,to_test,task_accepted,,
+1398.5179,D0028,transfer_accepted,C3,T(2-5),,to_test,task_accepted,,
+1398.5179,D0028,arm_state,C3,,,to_test,moving_to_source,,
+1398.5179,D0028,arm_movement_start,T(2-4),C3,,to_test,moving_to_source,2.5246,manhattan_distance=10;loaded=false
+1401.0425,D0028,arm_movement_complete,T(2-4),C3,,to_test,moving_to_source,2.5246,manhattan_distance=10;loaded=false
+1401.0425,D0028,arm_state,C3,,,to_test,picking,,
+1401.0425,D0028,resource_released,,,C3,to_test,,,
+1401.0425,D0028,device_picked,C3,Arm,C3,to_test,picking,,
+1401.0425,D0028,arm_state,Arm,,,to_test,moving_to_destination,,
+1401.0425,D0028,arm_movement_start,C3,T(2-5),,to_test,moving_to_destination,2.6556,manhattan_distance=11;loaded=true
+1403.6981,D0028,arm_movement_complete,C3,T(2-5),,to_test,moving_to_destination,2.6556,manhattan_distance=11;loaded=true
+1403.6981,D0028,arm_state,Arm,,,to_test,placing,,
+1403.6981,D0028,device_placed,,T(2-5),T(2-5),to_test,,,
+1403.6981,D0028,transfer_complete,C3,T(2-5),,to_test,placing,,
+1403.6981,D0028,arm_state,T(2-5),,,to_test,idle,,
+1403.6981,D0028,testing_start,T(2-5),,,testing,,,
+1403.6981,D0028,testing_duration_sampled,,,T(2-5),testing,,37.9502,
+1411.0375,D0029,testing_complete,T(2-4),,,tested,,,
+1411.0375,D0029,arm_state,T(2-4),,,tested,task_accepted,,
+1411.0375,D0029,transfer_accepted,T(2-4),Done Rack,,tested,task_accepted,,
+1411.0375,D0029,arm_state,T(2-4),,,tested,moving_to_source,,
+1411.0375,D0029,arm_movement_start,T(2-5),T(2-4),,tested,moving_to_source,0.25,manhattan_distance=1;loaded=false
+1411.2875,D0029,arm_movement_complete,T(2-5),T(2-4),,tested,moving_to_source,0.25,manhattan_distance=1;loaded=false
+1411.2875,D0029,arm_state,T(2-4),,,tested,picking,,
+1411.2875,D0029,resource_released,,,T(2-4),tested,,,
+1411.2875,D0029,device_picked,T(2-4),Arm,T(2-4),tested,picking,,
+1411.2875,D0029,arm_state,Arm,,,tested,moving_to_destination,,
+1411.2875,D0029,arm_movement_start,T(2-4),Done Rack,,tested,moving_to_destination,1.5081,manhattan_distance=6;loaded=true
+1412.7956,D0029,arm_movement_complete,T(2-4),Done Rack,,tested,moving_to_destination,1.5081,manhattan_distance=6;loaded=true
+1412.7956,D0029,arm_state,Arm,,,tested,placing,,
+1412.7956,D0029,device_placed,,Done Rack,,tested,,,
+1412.7956,D0029,transfer_complete,T(2-4),Done Rack,,tested,placing,,
+1412.7956,D0029,arm_state,Done Rack,,,tested,idle,,
+1412.7956,D0029,device_completed,Done Rack,,,completed,,,
+1437.1067,D0030,arrival,,Idle Rack,,arrived,,,
+1437.1067,D0030,device_state,Idle Rack,,,waiting_for_charger,,,
+1437.1067,D0030,resource_reserved,,C8,C8,waiting_for_charger,,,stage=charger
+1437.1067,D0030,device_state,Idle Rack,,,to_charger,,,
+1437.1067,D0030,arm_state,Idle Rack,,,to_charger,task_accepted,,
+1437.1067,D0030,transfer_accepted,Idle Rack,C8,,to_charger,task_accepted,,
+1437.1067,D0030,arm_state,Idle Rack,,,to_charger,moving_to_source,,
+1437.1067,D0030,arm_movement_start,Done Rack,Idle Rack,,to_charger,moving_to_source,3.3593,manhattan_distance=14;loaded=false

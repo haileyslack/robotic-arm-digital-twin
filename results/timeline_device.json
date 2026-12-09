@@ -1,0 +1,15 @@
+{
+  "device_id": "D0001",
+  "segments": [
+    {
+      "stage": "Charging",
+      "start_min": 22.5867,
+      "end_min": 47.2165
+    },
+    {
+      "stage": "Testing",
+      "start_min": 49.5461,
+      "end_min": 105.9897
+    }
+  ]
+}
