@@ -211,6 +211,8 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 presentation/.build/
+presentation/.build_milestone3/
+results/recording_demo/
 
 # PyPI configuration file
 .pypirc
